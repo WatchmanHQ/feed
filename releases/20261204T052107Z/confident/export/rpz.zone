@@ -1,0 +1,81 @@
+; WatchmanHQ confident list, release 20261204T052107Z. Valid until 2026-12-07 05:21 UTC; refresh daily and stop using it after that.
+; Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+; Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+; Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+$TTL 300
+@ IN SOA localhost. hostmaster.localhost. 1796361667 3600 600 86400 300
+@ IN NS localhost.
+2026pdf.com CNAME .
+*.2026pdf.com CNAME .
+asgamehub.com CNAME .
+*.asgamehub.com CNAME .
+carmaxclaim.com CNAME .
+*.carmaxclaim.com CNAME .
+cdn007-digitaldownloads.com CNAME .
+*.cdn007-digitaldownloads.com CNAME .
+dobeqnesmot.cc CNAME .
+*.dobeqnesmot.cc CNAME .
+dotcompanyinfo.com CNAME .
+*.dotcompanyinfo.com CNAME .
+eil786npto9u5bq.icu CNAME .
+*.eil786npto9u5bq.icu CNAME .
+gta6cloud.nexus CNAME .
+*.gta6cloud.nexus CNAME .
+gta6demo.asia CNAME .
+*.gta6demo.asia CNAME .
+guestsisfilesjpmp.com CNAME .
+*.guestsisfilesjpmp.com CNAME .
+hjazfioe.surf CNAME .
+*.hjazfioe.surf CNAME .
+impdocw.com CNAME .
+*.impdocw.com CNAME .
+internet-speed-check.com CNAME .
+*.internet-speed-check.com CNAME .
+kmxclaim.com CNAME .
+*.kmxclaim.com CNAME .
+legal-everpuredata.com CNAME .
+*.legal-everpuredata.com CNAME .
+masterdarky.com CNAME .
+*.masterdarky.com CNAME .
+mcdonaldmedianetwork.com CNAME .
+*.mcdonaldmedianetwork.com CNAME .
+neihite.cc CNAME .
+*.neihite.cc CNAME .
+otxsmart.com CNAME .
+*.otxsmart.com CNAME .
+paleasbest.top CNAME .
+*.paleasbest.top CNAME .
+pcsofts.site CNAME .
+*.pcsofts.site CNAME .
+pctrainerhub.com CNAME .
+*.pctrainerhub.com CNAME .
+signalpane.cfd CNAME .
+*.signalpane.cfd CNAME .
+snekblockdev.com CNAME .
+*.snekblockdev.com CNAME .
+velmontriq.net CNAME .
+*.velmontriq.net CNAME .
+videohostinginsort.net CNAME .
+*.videohostinginsort.net CNAME .
+westlaw-signon.com CNAME .
+*.westlaw-signon.com CNAME .
+wishgrove.cfd CNAME .
+*.wishgrove.cfd CNAME .
+api.o45qhw6g17bwhdy.icu CNAME .
+bore.pub CNAME .
+c2.jndft28.xyz CNAME .
+content.document-hub.top CNAME .
+federation.aegeneair.com CNAME .
+ftp.vietnam852.com CNAME .
+land.jndft28.xyz CNAME .
+mch.jndft28.xyz CNAME .
+nl-backend.cnpcyprus.net CNAME .
+nl-backend.gatewaynet.site CNAME .
+ns.mo7sen.dev CNAME .
+remote.medochomie.com CNAME .
+sc.payproofkit.com CNAME .
+scontent.storys.top CNAME .
+static.docs-helper.top CNAME .
+svc.workplace-local.com CNAME .
+www.hlushkova.top CNAME .
+www.litellm.dev CNAME .
