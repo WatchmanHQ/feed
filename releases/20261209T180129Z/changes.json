@@ -1,0 +1,369 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "c.doghodl.com"
+    },
+    {
+      "type": "domain",
+      "value": "gmeltd.com"
+    },
+    {
+      "type": "domain",
+      "value": "gmeltdus.com"
+    },
+    {
+      "type": "domain",
+      "value": "pt.macbookboost.pro"
+    },
+    {
+      "type": "domain",
+      "value": "pt.macosboost.pro"
+    },
+    {
+      "type": "domain",
+      "value": "qbpremiumsupports.com"
+    },
+    {
+      "type": "domain",
+      "value": "regiontoday.com"
+    },
+    {
+      "type": "domain",
+      "value": "supportmanager.vercel.app"
+    },
+    {
+      "type": "ip",
+      "value": "143.20.97.146"
+    },
+    {
+      "type": "ip",
+      "value": "156.244.2.26"
+    },
+    {
+      "type": "ip",
+      "value": "185.120.78.88"
+    },
+    {
+      "type": "ip",
+      "value": "185.32.124.201"
+    },
+    {
+      "type": "ip",
+      "value": "38.33.137.165"
+    },
+    {
+      "type": "ip",
+      "value": "45.11.181.125"
+    },
+    {
+      "type": "ip",
+      "value": "46.30.188.124"
+    },
+    {
+      "type": "md5",
+      "value": "46c4c75c8187157b3ba1fdfa649a0ed0"
+    },
+    {
+      "type": "md5",
+      "value": "5dfa47b84bb4738e7ec7b38c9bf853bb"
+    },
+    {
+      "type": "sha1",
+      "value": "01d1567b6bdf2f5a85b98fa065ffb0b849bfa3d7"
+    },
+    {
+      "type": "sha1",
+      "value": "184c24db0ae29cc0411c4e69675a94f40c16c224"
+    },
+    {
+      "type": "sha1",
+      "value": "c8f9fd413909ff7c3760d57deb20465eed8819e8"
+    },
+    {
+      "type": "sha256",
+      "value": "0341ea3547026e11c08588cb4b9b6dc9169addc68a593ade7beba57c8a6d9d96"
+    },
+    {
+      "type": "sha256",
+      "value": "09077c552fa94b02c9396b9a2fefa4b8051688b8c6e7b1c22e3ffebd61451444"
+    },
+    {
+      "type": "sha256",
+      "value": "0bf642bd6feb5f4945760f91b6728f4f4435c0ad235d16b71ad5a08710dfe861"
+    },
+    {
+      "type": "sha256",
+      "value": "0d0ec67ee49d35e22089ec55abffb62ed4a86ef2d2941a87af5a315e2a581de7"
+    },
+    {
+      "type": "sha256",
+      "value": "138386e8b4363a5fed9e2cb4a0614589241172633439c6f970abccc6b23eccd4"
+    },
+    {
+      "type": "sha256",
+      "value": "181485298c81ea3f7ae87bb6ed21cb7332095ec61f0564d87c898afaf6ebed30"
+    },
+    {
+      "type": "sha256",
+      "value": "224855163fdea724362aa6662ae326219e8259966f2cc7e505441d5c6132992e"
+    },
+    {
+      "type": "sha256",
+      "value": "319b59afc903ab547516a6cd1e3ee65b258e1053d98395a82b19d3ef65c4edd4"
+    },
+    {
+      "type": "sha256",
+      "value": "347af99d39406f413365f48e25040a46c6df2da6cba7374b87de9450d2fdd704"
+    },
+    {
+      "type": "sha256",
+      "value": "3c52d148996a9e666b1906fbb85f7d4690aae8126c1af9d012f56ecb53e90522"
+    },
+    {
+      "type": "sha256",
+      "value": "3ff95641a592d3e22361b6ebf3961eb05003dc1405429c2f35fe9c2c576665aa"
+    },
+    {
+      "type": "sha256",
+      "value": "4066a01d6bd9119bc2f99812e2c9d4824d1679103686f5dc25f5bee66deda2ee"
+    },
+    {
+      "type": "sha256",
+      "value": "45c2031993c80d83727c8f9f2b4387e354adda84b94ae3c4d80e3ddc1b1065ac"
+    },
+    {
+      "type": "sha256",
+      "value": "46e1dbba4a2fecc48c5f9208b7af92fb37f5fa2f15a81a82c10b2ea79c838c09"
+    },
+    {
+      "type": "sha256",
+      "value": "49802358d111c1e28a9919f50cc3e42f146381ec27bf3135c32035866ff3f377"
+    },
+    {
+      "type": "sha256",
+      "value": "64cf02d9ee87bf0748fc8f7d9a6d7fb741e5f68c2644186c3bc29719decdc998"
+    },
+    {
+      "type": "sha256",
+      "value": "65ec3a21ec039f2c9bf6593eebf4332549650fb53c00281d9629ec3bf706c445"
+    },
+    {
+      "type": "sha256",
+      "value": "67efd370b6507d86faccc5dc1e7cae5a292c0bd9d233d057270ab42d1eebd834"
+    },
+    {
+      "type": "sha256",
+      "value": "697ee40f82162ad7564b783b448d5a5dfcc15831de33cddd259a06b87486e37e"
+    },
+    {
+      "type": "sha256",
+      "value": "82defebabd7f3d2fd18c6c90cbd7141302abc0118d1ca844f7d95729e958cf4d"
+    },
+    {
+      "type": "sha256",
+      "value": "86270d5238e50291a0d7eee02f8b0ca7d5f46acb12e19193276fbe84be3835e0"
+    },
+    {
+      "type": "sha256",
+      "value": "863efda421830bdbead4d1ca075a81a1b7f7a2aca4b66cac4fa56631c6859402"
+    },
+    {
+      "type": "sha256",
+      "value": "91fe3f9a08edccae401f318bdfcca90b1307cd72b9652ba2f925af786c0e1ed6"
+    },
+    {
+      "type": "sha256",
+      "value": "9cd466213a2b2e34bc2383376513c029214564965d4a5697aac73a7c7b2c87e5"
+    },
+    {
+      "type": "sha256",
+      "value": "a1af2240f36f98a03ae1a0640dda065053145f16f74f75bc37d6927f33d5bea7"
+    },
+    {
+      "type": "sha256",
+      "value": "a31004863e9a8bcf57cdf3a9a235053b23a4698969554f423715a96d99e1312c"
+    },
+    {
+      "type": "sha256",
+      "value": "a721db30b9d6df796aa3249aca6e0990da66d9b9da93b8d04c1e6621ec6a68f3"
+    },
+    {
+      "type": "sha256",
+      "value": "b6388c1bf3a98aff4c58d1a9dff4030c49ba82be61d64b5113c075eebf3632a8"
+    },
+    {
+      "type": "sha256",
+      "value": "ba8ca9e5dd7a27baeef6eb94a08dd0ba8d8f8a01d945c987f656b53f522acd57"
+    },
+    {
+      "type": "sha256",
+      "value": "bb0fe17bd6987ec56309479cc1acd550ac5f83159f6a0596e35793ece4b18c4a"
+    },
+    {
+      "type": "sha256",
+      "value": "bda90aee9f42ba50180dba54da51ca2ef626827c04098b327dbfd0f7ef9a1499"
+    },
+    {
+      "type": "sha256",
+      "value": "d26e18cff41a2da66930608ff32af38d32ec9a394e5c26c453167b2a74d7be57"
+    },
+    {
+      "type": "sha256",
+      "value": "d6ee32f302513eec72c656bd82dec65fd5beeff373cef3f827fc72c2dca8a596"
+    },
+    {
+      "type": "sha256",
+      "value": "e548f29d613f1122e3825f9c7df1b9d737ba8762b1601b4cd87712dc7e50174b"
+    },
+    {
+      "type": "sha256",
+      "value": "f08ebe99b6231af171634a818528d5c5a5ea905168b0a9abfed45d11076ba5c5"
+    },
+    {
+      "type": "sha256",
+      "value": "f854c1ff1d5054cb776f868fd7bde05ea1ae9cbc172d47692a2c29bd4cc45ade"
+    },
+    {
+      "type": "sha256",
+      "value": "f862c8a65a5927e7e1f2b5886958d7f37e8e086c605013ad07dbdfb1b9d0d718"
+    },
+    {
+      "type": "sha256",
+      "value": "f9f16a36f2c13b6764aaee0ce8b71fdfd7f277f1501cdaddc729493dafe2fb1f"
+    },
+    {
+      "type": "sha256",
+      "value": "fab4797ffcc5d7a06bec29298ebe41d2f0605375b0312d6a703e3f15a3b822af"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "api.telephoneip.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "api.truesmart.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "cloud.shinewrist.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "finger.linked4x.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "gitprogram.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "mail.uaiubifas.top",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "noht1ng.top",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "oktasession.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "photos.msbenefit.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "proof.gitprogram.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "skipraid.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "stro7121.blob.core.windows.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "104.243.43.115",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "107.189.16.215",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "107.189.27.223",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "107.189.27.46",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "178.16.54.222",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "193.57.9.155",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "193.57.9.17",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "91.108.240.156",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "md5",
+      "value": "ced9a1d9f49704d4fbc9a3b03d8610a1",
+      "why": "mentioned in a report, but with no stated malicious role"
+    },
+    {
+      "type": "url",
+      "value": "https://photos.msbenefit.com/fa/t3",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://proof.gitprogram.com/a4/j8",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://stro7121.blob.core.windows.net/dpp1/config.py",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://xyz0102.gitprogram.com/a001",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261208T154046Z",
+  "release": "20261209T180129Z"
+}

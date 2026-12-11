@@ -1,0 +1,16 @@
+# WatchmanHQ confident/ips.txt  release 20261210T195224Z
+# Validated, and either reported as malicious by 2+ independent sources, or registered by the attacker shortly before a recent report. Check against your own traffic before enforcing.
+# IP addresses.
+# Valid until 2026-12-13 19:52 UTC. Do not enforce after that.
+# 8 entries. Sources for each: https://watchmanhq.com/watch/confident/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+132.243.175.158
+134.255.225.217
+149.104.111.71
+155.94.150.39
+180.71.194.241
+185.99.255.28
+38.33.137.165
+45.39.198.18

@@ -1,0 +1,17 @@
+# WatchmanHQ fresh/urls.txt  release 20261209T180129Z
+# Blocking domains and URLs first reported in the last 14 days, none taken down: the newest names, which free filtering resolvers have had the least time to add. Part of blocking: pilot in alert-only mode first.
+# Full URLs. Match exactly.
+# Valid until 2026-12-12 18:01 UTC. Do not enforce after that.
+# 9 entries. Sources for each: https://watchmanhq.com/watch/blocking/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+https://api.rorun.org/v1/session
+https://cas-edu.org/download/fetch/list6/33915/view/82237588-a441-4bf9-8f54-17323cda9dbc
+https://horizonlauncher.net/install.ps1
+https://multiroblox.cc/multiroblox.zip
+https://multiroblox.cc/runtime
+https://pakcop.org/download/fetch/list1/22751/view/0c92310a-d9ae-4fea-8906-8b8760c9a596
+https://pakonline.org/download/fetch/list1/34687/view/4a2f7cef-68b1-4f84-936c-b64d265f8e8a
+https://pksecure.org/download/fetch/list1/27322/view/ddf1d0a0-8508-492b-a8d7-ab7f0cb1be86
+https://pksecure.org/download/fetch/list1/28453/view/a4dbc783-1370-45c4-a986-025bd1e0a0b2

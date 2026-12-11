@@ -1,0 +1,17 @@
+{
+  "blocking_added": [],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "kilishy.qhigh.com",
+      "why": "popular site (qhigh.com is ranked #99337); often a victim, lure or abused service"
+    },
+    {
+      "type": "sha256",
+      "value": "1bbf063b29084d4f3f9eff487e766a73a0eb3b16f2e12aa7f3a6d8109541a5a0",
+      "why": "mentioned in a report, but with no stated malicious role"
+    }
+  ],
+  "previous_release": "20261205T223100Z",
+  "release": "20261206T134106Z"
+}
