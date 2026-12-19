@@ -1,0 +1,351 @@
+{
+  "files": {
+    "blocking/domains.txt": {
+      "entries": 745,
+      "sha256": "05afdbb6cfafe28acca67669145526355b0ebb3aa561e00cb29ffb0ec2316720"
+    },
+    "blocking/export/abp.txt": {
+      "entries": 5965,
+      "sha256": "6fe6dfefa1735a94a28e0383faf5ac66df8315c6b7dff6945983064cde0fb0ff"
+    },
+    "blocking/export/added.txt": {
+      "entries": 5965,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "blocking/export/defender-1.csv": {
+      "entries": 5965,
+      "sha256": "90ea2b1db49d0fa93df76a93ecdf18304e38b6a1c335ed46bd87e1c5b66f6a35"
+    },
+    "blocking/export/defender-10.csv": {
+      "entries": 5965,
+      "sha256": "35a1710e1313ad69805c250d78e401cd9db4641ac6c29822e0e2b63dc64fe6f2"
+    },
+    "blocking/export/defender-2.csv": {
+      "entries": 5965,
+      "sha256": "75dc75cefa1ebb2a88a9fd64e7447cd23262fa2cf580f002028bf42278771026"
+    },
+    "blocking/export/defender-3.csv": {
+      "entries": 5965,
+      "sha256": "9bba8f92ceb660e3b5bc317cf03a4dd1dc6f9396a6e6daaa80c18017be6f4cdb"
+    },
+    "blocking/export/defender-4.csv": {
+      "entries": 5965,
+      "sha256": "4b6e292bc6bae35fa9d80f63059713d8683f45f578306bdf030715a9ab3d8463"
+    },
+    "blocking/export/defender-5.csv": {
+      "entries": 5965,
+      "sha256": "e3169198980be9f5349e11037e2f3a1e262c66579fd0900e09b15114b87408c0"
+    },
+    "blocking/export/defender-6.csv": {
+      "entries": 5965,
+      "sha256": "e41ef4a793f5b54670f784badceb2427faab7a8ce912611b2de9befa677cc366"
+    },
+    "blocking/export/defender-7.csv": {
+      "entries": 5965,
+      "sha256": "4426693c78d6250becf789a61ee6bce455caf644c2f595bc8bc4a504e3aec1fd"
+    },
+    "blocking/export/defender-8.csv": {
+      "entries": 5965,
+      "sha256": "c3446ee23b89e7b5f2a2970c508de0faddedd141e824834800a86e1879141543"
+    },
+    "blocking/export/defender-9.csv": {
+      "entries": 5965,
+      "sha256": "bd684539e3a2bb63c48f5133c9cbd393be44068110f0f3e7ba435654cb8236f3"
+    },
+    "blocking/export/dnsmasq.conf": {
+      "entries": 5965,
+      "sha256": "82a1249d4711a6e858a32042e453df79ad977f593417dd525589337a848579a3"
+    },
+    "blocking/export/etc-hosts.txt": {
+      "entries": 5965,
+      "sha256": "eb47fbc11412d9550a330679774428323f2fef8d8b23ddba58a6b06cd3a9ce36"
+    },
+    "blocking/export/fortigate-domains.txt": {
+      "entries": 5965,
+      "sha256": "2f58612c2338ca9770437dddca7365cc04148b3057be495465b42eba7071ec51"
+    },
+    "blocking/export/hashes-md5.txt": {
+      "entries": 5965,
+      "sha256": "c41f8ef59d68687965e519ed758958bb39b37c21d5c6cab378d61a2dec0fcbcd"
+    },
+    "blocking/export/hashes-sha1.txt": {
+      "entries": 5965,
+      "sha256": "6360f3b4421b8a28b4b6924af425135360052d72db400d5bcb10164f1c366016"
+    },
+    "blocking/export/hashes-sha256.txt": {
+      "entries": 5965,
+      "sha256": "6227d717b97b6fe94eba1e462bc8adb9ad41498e0ab366891486ea1ca7c9fbef"
+    },
+    "blocking/export/paloalto-domains.txt": {
+      "entries": 5965,
+      "sha256": "e9a387cf6da2d55fe94549db9ddcd6ad953f2649db5a9c896fa429e3417e95c6"
+    },
+    "blocking/export/paloalto-urls.txt": {
+      "entries": 5965,
+      "sha256": "9245b537ecd572931dbd6a7bd4bd7cf751a1cbe81afaed521bb9732384694dde"
+    },
+    "blocking/export/plain-ips.txt": {
+      "entries": 5965,
+      "sha256": "801be99579916c197628e735b48446ab0a0701e0f802a727c54bd6bad772edc8"
+    },
+    "blocking/export/plain-ipv4.txt": {
+      "entries": 5965,
+      "sha256": "801be99579916c197628e735b48446ab0a0701e0f802a727c54bd6bad772edc8"
+    },
+    "blocking/export/plain-ipv6.txt": {
+      "entries": 5965,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "blocking/export/plain-urls.txt": {
+      "entries": 5965,
+      "sha256": "c7f145d91e6313b63ca436e3116bb27d2c212386e81f5dd020bf2fab5dbbe10e"
+    },
+    "blocking/export/removed.txt": {
+      "entries": 5965,
+      "sha256": "36f4f1ca3cd8ec3537c1f32671f329152fd14171eadd26002cd7c4735c7b5f94"
+    },
+    "blocking/export/rpz.zone": {
+      "entries": 5965,
+      "sha256": "81a875701d5cde174d9c48ed73895b200a13fc9d7dfc20c73ccc06d5d5e5334c"
+    },
+    "blocking/export/unbound.conf": {
+      "entries": 5965,
+      "sha256": "984ed40ecf512a8f8e0341d4f72d9793bb0b93d66135a5aa33bd844469ee7988"
+    },
+    "blocking/hashes.txt": {
+      "entries": 4220,
+      "sha256": "fcca35843cc19119c7c4ca97e008da2ca73c478545cb3267f48fff8aee3e3a53"
+    },
+    "blocking/hosts.txt": {
+      "entries": 388,
+      "sha256": "4f9221e1fdf90d618a5b887ece63ac2cb07869f1edd9547ec67de09f37a8d117"
+    },
+    "blocking/ips.txt": {
+      "entries": 256,
+      "sha256": "cf73589e864791ed0fd607720bbc126077d879f357b141175d06ad4d5043bfb6"
+    },
+    "blocking/urls.txt": {
+      "entries": 356,
+      "sha256": "f2911ebe0d9a5de9a286a018623c6bb40f3f8870784defd36a271ed4cfce57ab"
+    },
+    "changes.json": {
+      "entries": 11,
+      "sha256": "7e942eff0a5ce3e3f4ace1cab8bb5d9d84dde8db86785b7a981d0bca882510db"
+    },
+    "compromise-check/domains.txt": {
+      "entries": 349,
+      "sha256": "9d51bd9dfa38c30781886e386be3717a7e7738db182712eb1c74cc88fb02cc61"
+    },
+    "compromise-check/export/plain-domains.txt": {
+      "entries": 435,
+      "sha256": "21b5cb7f2d9a8f5785b5240efd9cc383c14ac0bae9b4b005bc995920ffc9b7a4"
+    },
+    "compromise-check/export/plain-urls.txt": {
+      "entries": 38,
+      "sha256": "0cba5f190d9514e37612037d9d3e932abb768922d09de029d41ef7af02472dd4"
+    },
+    "compromise-check/hosts.txt": {
+      "entries": 86,
+      "sha256": "66b43caa249b99e7cbb6e78ad07850391c917c99ed2da5c3162859e5119a30df"
+    },
+    "compromise-check/urls.txt": {
+      "entries": 38,
+      "sha256": "b9d85d79a13df7965056065c9528fc7e8e0b84531cf79ec7cbf3f182be8ce7ef"
+    },
+    "confident/domains.txt": {
+      "entries": 33,
+      "sha256": "d28b8a2d506cbfdf676b6a9daa870e3124adaded37e81d653dc9518253694589"
+    },
+    "confident/export/abp.txt": {
+      "entries": 122,
+      "sha256": "d53fc08108fc4a75d32752eb29eea02662168e89f65a33242fcc485fc62de461"
+    },
+    "confident/export/added.txt": {
+      "entries": 122,
+      "sha256": "da9b1953ef5c1afb191f3254af5aebf59197dde1e5b99d4c55aaaed2dbcee777"
+    },
+    "confident/export/defender-1.csv": {
+      "entries": 122,
+      "sha256": "81025a4a5a0bae2ac058a5d00ec20375a1eb8b860623053630a489b7ed932028"
+    },
+    "confident/export/dnsmasq.conf": {
+      "entries": 122,
+      "sha256": "8c02abe0d97932d7fdd614f959dbb11418845710143029332c0347dcc7c48288"
+    },
+    "confident/export/etc-hosts.txt": {
+      "entries": 122,
+      "sha256": "bf9210c08cd513e17839798e7ffcb9747767c74f719667ff81c3cd345d275f7e"
+    },
+    "confident/export/fortigate-domains.txt": {
+      "entries": 122,
+      "sha256": "9adf756e156984937af4ea5646f6edf6feab965408c4f44c8f8ce71f0ac590a0"
+    },
+    "confident/export/hashes-md5.txt": {
+      "entries": 122,
+      "sha256": "cd766adb1ab01b1c8a5debdf5b009bf465b3d2486b2a466b3c140caa18b06a84"
+    },
+    "confident/export/hashes-sha1.txt": {
+      "entries": 122,
+      "sha256": "d9c75d3e67af3f4608900dc9085b9bbd5638b42ce83eb826cd7bd3c886604d5f"
+    },
+    "confident/export/hashes-sha256.txt": {
+      "entries": 122,
+      "sha256": "eca84c2d63d03db7c21fb52fdd6a5568d6f12c534fe74fb4a7e71ced12e543da"
+    },
+    "confident/export/paloalto-domains.txt": {
+      "entries": 122,
+      "sha256": "5a32cdbd1ae7534eec5ee8686a6c1b01fc3abab07451a09a54d80c97e9036b29"
+    },
+    "confident/export/paloalto-urls.txt": {
+      "entries": 122,
+      "sha256": "554a3fcdf7009b3813dbb552276f55b9d153fb319d0cf31afda01dfc619e97e9"
+    },
+    "confident/export/plain-ips.txt": {
+      "entries": 122,
+      "sha256": "f6fb982787b4a633cc0940e8e5603275f8331165e308219fa868ce4db348441e"
+    },
+    "confident/export/plain-ipv4.txt": {
+      "entries": 122,
+      "sha256": "f6fb982787b4a633cc0940e8e5603275f8331165e308219fa868ce4db348441e"
+    },
+    "confident/export/plain-ipv6.txt": {
+      "entries": 122,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "confident/export/plain-urls.txt": {
+      "entries": 122,
+      "sha256": "468b1c102fb910a89c013291360029bd374f9cf914a41572c05ed9190f88aeda"
+    },
+    "confident/export/removed.txt": {
+      "entries": 122,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "confident/export/rpz.zone": {
+      "entries": 122,
+      "sha256": "520d630ff1a8a805868b04c29fd269caafef71446d2a1184398a30572592153f"
+    },
+    "confident/export/unbound.conf": {
+      "entries": 122,
+      "sha256": "c477354712cb10c14ffc91a105abef3ccc0e415a679fab77a29afa6c7fc88e13"
+    },
+    "confident/hashes.txt": {
+      "entries": 60,
+      "sha256": "09a42714e74dde1574322ebfd856d08e10238b0f7a56dd661d3fc513300b9a2f"
+    },
+    "confident/hosts.txt": {
+      "entries": 18,
+      "sha256": "612b9980261245839414d369bd5c41e6c8b1a384c25a56c1be95f5df30150e9a"
+    },
+    "confident/ips.txt": {
+      "entries": 2,
+      "sha256": "b1b2ba63d071e7a75a4f6284d20595cb08dee30b9b4752d481106eb9a28200f0"
+    },
+    "confident/urls.txt": {
+      "entries": 9,
+      "sha256": "fd45a154b02177bdfe1a1a476d94b4074413469baa737b06db331676c8cceba2"
+    },
+    "fresh/domains.txt": {
+      "entries": 135,
+      "sha256": "628a56f9e37fa8e71f0b4ebdaa960bdc05d9dd14ba225ee74b9d951bbeb564e1"
+    },
+    "fresh/export/abp.txt": {
+      "entries": 176,
+      "sha256": "49709d43334cfa2bab0fd650d35de43a9a629cf142395bd0c885cba025ec426a"
+    },
+    "fresh/export/added.txt": {
+      "entries": 176,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "fresh/export/defender-1.csv": {
+      "entries": 176,
+      "sha256": "62962a7bf08b2de6826965b8eb0d7cd393e4d339cb2529828b1926a4708cfce0"
+    },
+    "fresh/export/dnsmasq.conf": {
+      "entries": 176,
+      "sha256": "eac2704c7ba19ab2904e79074103a1cf0d36eabf2b1865e3dbe686c2305af0d1"
+    },
+    "fresh/export/etc-hosts.txt": {
+      "entries": 176,
+      "sha256": "efe539300d9e7b5ec6266a6fcff1b55a7fc44fb47d21e4486a0f24f22fd88404"
+    },
+    "fresh/export/fortigate-domains.txt": {
+      "entries": 176,
+      "sha256": "579cf0dc26baeb43b91c5d6abf2181ece07ec17e939a2e55ddcc6d40729cb661"
+    },
+    "fresh/export/paloalto-domains.txt": {
+      "entries": 176,
+      "sha256": "07dc42dc111e1359cdba16d4bdea94c47a4fb758f26cd1658934c38a931d3200"
+    },
+    "fresh/export/paloalto-urls.txt": {
+      "entries": 176,
+      "sha256": "bcb77195c2547984defcaf0037803ffa199a7d5d47ae0e01f7d90daa835e08d6"
+    },
+    "fresh/export/plain-urls.txt": {
+      "entries": 176,
+      "sha256": "ffcd8a08bee6cb069aae034b040bcd87affa953319d0b25a2e64d9f1512cb917"
+    },
+    "fresh/export/removed.txt": {
+      "entries": 176,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "fresh/export/rpz.zone": {
+      "entries": 176,
+      "sha256": "70a9874c84f8c8a0a205afe23db2d7b7b0214044d7d99d7e9a28f21752888242"
+    },
+    "fresh/export/unbound.conf": {
+      "entries": 176,
+      "sha256": "345b5bf60947f6f66146bda83edffda003ca5828d1a1db4832e1434dc6daa98c"
+    },
+    "fresh/hosts.txt": {
+      "entries": 27,
+      "sha256": "6765fa3bccaa773c5eac7d283d04372937354eb7b21f9e8cfc2819e5a5f16aef"
+    },
+    "fresh/urls.txt": {
+      "entries": 14,
+      "sha256": "f0427e697756546fa8b38d8c6b7cdeffe037372458ead3bade71b70b3a466880"
+    },
+    "hunting/domains.txt": {
+      "entries": 3173,
+      "sha256": "01806bbe0ea18391f0b16c7639dfaf08a3154747f04a4caefd1cb8fd89d98893"
+    },
+    "hunting/hashes.txt": {
+      "entries": 4272,
+      "sha256": "80d923a5c36275bcb5b5f0dd6ac5dfb821ace83f76a2a181d4eecc2ee5e1bbf2"
+    },
+    "hunting/hosts.txt": {
+      "entries": 1657,
+      "sha256": "e06be8467d8fe0cd6a510cee7382a4e7b0cc014c973236c641ef36cd11dd891f"
+    },
+    "hunting/ips.txt": {
+      "entries": 2173,
+      "sha256": "62edb61375dbad81204e0933fa2a59475ca8028301eda25264298086a6cd5adf"
+    },
+    "hunting/urls.txt": {
+      "entries": 1310,
+      "sha256": "b84356b68e451ed02e24c34e6b20226cae4a5e81525c75c61dbff2ad1f7fbc83"
+    },
+    "patch-now/alerts.json": {
+      "entries": 11,
+      "sha256": "0312cdd2b5c4a803e73e350c794e4b62d983779858aa3b380ac0e122cd82107f"
+    },
+    "patch-now/alerts.md": {
+      "entries": 11,
+      "sha256": "e39a09232623240f0d7ba95fd8b9b68357b337ae4189e267464de6b803abbfc4"
+    },
+    "patch-now/feed.xml": {
+      "entries": 11,
+      "sha256": "ca8db2f0ae87980de728be16249c7db245720192cf694f207ded0a95dca3ec34"
+    },
+    "report.md": {
+      "entries": 122,
+      "sha256": "48b4f8d117eae93cf902e4ddd09e342b19663c638f8a839c0d6a4ef8cbeb8230"
+    },
+    "track_record.json": {
+      "entries": 66,
+      "sha256": "8208d9233c534c2f9fd1ecbe5bfc97cc53d606907cc80fb25b70ba36a7c97d1d"
+    }
+  },
+  "generated": "2026-12-05T20:18:37.006497+00:00",
+  "release": "20261205T201837Z",
+  "valid_until": "2026-12-08T20:18:37.006497+00:00"
+}

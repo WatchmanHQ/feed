@@ -1,0 +1,170 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "syncjob4080.com"
+    },
+    {
+      "type": "ip",
+      "value": "45.56.69.210"
+    },
+    {
+      "type": "ip",
+      "value": "72.128.36.36"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "md5",
+      "value": "31ced0d01855ce9b66a9fb786edc8d90",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "md5",
+      "value": "3236facc7a30df4ba4e57fddfba41ec5",
+      "why": "the hash of VeraCrypt, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "md5",
+      "value": "3dfb151d082df7937b01e2bb6030fe4a",
+      "why": "analyst override on 2026-12-18: hunt (listed in its report as the installer of NetBird, a genuine remote-network tool the attackers brought with them; blocking it would block legitimate use)"
+    },
+    {
+      "type": "md5",
+      "value": "74b025084026d8d9a64661bf995d835b",
+      "why": "the hash of MeshCentral, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "md5",
+      "value": "7675b38aabebc8427171447edd484b5b",
+      "why": "analyst override on 2026-12-18: hunt (a standalone build of LuaJIT, a genuine program that runs Lua scripts; the attackers used it to run theirs)"
+    },
+    {
+      "type": "md5",
+      "value": "84802caf2579cfe7a38f079a64a3cd22",
+      "why": "analyst override on 2026-12-18: suppress (the real pythonw.exe, a part of Python that the attackers used to load their own code; its report calls it legitimate)"
+    },
+    {
+      "type": "md5",
+      "value": "9e5870fc5fadd943307eecaef74bbf69",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "md5",
+      "value": "be739a7036dc8e2ee8608fba13c8c3a4",
+      "why": "analyst override on 2026-12-18: hunt (the real Sandboxie start.exe, which the attackers used to load their own code; its report calls it legitimate)"
+    },
+    {
+      "type": "md5",
+      "value": "d75cb9920d1d3d280518ddccfe4789d2",
+      "why": "the hash of gsocket, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "md5",
+      "value": "d955d03104f988582cbd2967177693d3",
+      "why": "analyst override on 2026-12-18: hunt (the real ZoomIt, a Microsoft Sysinternals tool that the attackers used to load their own code; its report calls it legitimate)"
+    },
+    {
+      "type": "md5",
+      "value": "dabdabcdd97652c9175a18b3ee8847f8",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "md5",
+      "value": "e035c858c1969cffc1a4978b86e90a30",
+      "why": "analyst override on 2026-12-18: hunt (listed in its report as NetBird, a genuine remote-network tool the attackers brought with them; blocking it would block legitimate use)"
+    },
+    {
+      "type": "sha1",
+      "value": "163c81187d8024123912c3c12d905fd5210afcb3",
+      "why": "analyst override on 2026-12-18: hunt (listed in its report as a signed OpenAI or Anthropic program that the attackers used to load their own code; blocking it could block the real app)"
+    },
+    {
+      "type": "sha1",
+      "value": "18821dbb53892d6faa14b1f063517a0302057290",
+      "why": "the hash of gsocket, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha1",
+      "value": "2a596d8db43e35951fb820588eed43872606f154",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha1",
+      "value": "30a3b3ffaf025d93850402de323387f1ebc5ca7a",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha1",
+      "value": "48a2a15803ca7784e61dccc9435786d4203ce48b",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "082a55731f972cd15e103104229a68175a8c59a52bae05daa8ed4302df7c2dec",
+      "why": "the hash of FRP, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "141bc0c7413665970cc33ba7b31f8e2ab0d1f9fb0363478aa6d3fd444e6745a4",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "2587217bc685527480c803ddf34a56ae9d9bf02681828a8a2081acc775312cf3",
+      "why": "the hash of FRPC, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+      "why": "analyst override on 2026-12-18: suppress (the EICAR test file, which a research team used to test a filter; its report calls it harmless)"
+    },
+    {
+      "type": "sha256",
+      "value": "35296e7a34688ca3e3159bcdf92b4d60ba4173a2369aca531bb7bc959f68ed9c",
+      "why": "the hash of CredentialsFileView, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417",
+      "why": "analyst override on 2026-12-18: hunt (a package the attackers published as bait; its report calls it clean, though finding it points to the attack)"
+    },
+    {
+      "type": "sha256",
+      "value": "676cf55076127dab1403c3322d38bf72b62f8aaff25534e5af7b02fc1474a9c0",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "8ff1c1967841a595d996a649c8134b7a5970dcf94624b237d1b089e7c6266167",
+      "why": "the hash of Webbrowserpassview, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "a6d184715cbb596edac024089ae493785ba3c4519b493946c8f850b4bd08836c",
+      "why": "the hash of frpc, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "cdb90179188a142d24147edcb72be8b574fac4f6833fff15a6ee803754dec0c0",
+      "why": "the hash of FRP, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa",
+      "why": "the hash of GSocket, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "e1ff808321ce952384b7fff720584c48ec0fd36480d6bc9ac0d5db036102c368",
+      "why": "the hash of FRP, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    },
+    {
+      "type": "sha256",
+      "value": "f6ac9e5e76bc9daf4772c5be43c9eac1d2611caafd49fac70bbb8eebfa4781ac",
+      "why": "the hash of FRP, a legitimate tool the attacker used: blocking it would also block legitimate use"
+    }
+  ],
+  "previous_release": "20261219T014932Z",
+  "release": "20261219T030321Z"
+}

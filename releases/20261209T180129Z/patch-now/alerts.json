@@ -1,0 +1,770 @@
+{
+ "alerts": [
+  {
+   "advisories": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+    "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com"
+   ],
+   "alert_since": "2026-12-07",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-145693",
+   "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+   "equipment": "Email server (Microsoft Exchange)",
+   "federal_due_date": "2026-12-10",
+   "kev_added": "2026-12-07",
+   "latest_activity": "2026-12-09",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "product": "Exchange Server",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-12-09",
+     "publisher": "Malwarebytes Labs",
+     "title": "Update Windows now to fix a flaw that lets attackers bypass sign-in",
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in"
+    },
+    {
+     "published": "2026-12-09",
+     "publisher": "KrebsOnSecurity",
+     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+     "published": "2026-12-08",
+     "publisher": "BleepingComputer",
+     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    },
+    {
+     "published": "2026-12-08",
+     "publisher": "SANS Internet Storm Center",
+     "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+     "url": "https://isc.sans.edu/diary/rss/33588"
+    },
+    {
+     "published": "2026-12-08",
+     "publisher": "Cisco Talos",
+     "title": "Microsoft Patch Tuesday for December 2026 \u2014 Snort rules and prominent vulnerabilities",
+     "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+    },
+    {
+     "published": "2026-12-07",
+     "publisher": "BleepingComputer",
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "published": "2026-12-07",
+     "publisher": "BleepingComputer",
+     "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "published": "2026-12-07",
+     "publisher": "BleepingComputer",
+     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+    }
+   ],
+   "vendor": "Microsoft",
+   "vulnerability": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://www.veeam.com/kb4649"
+   ],
+   "alert_since": "2026-11-13",
+   "cisa_required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cve": "CVE-2024-40711",
+   "description": "Veeam Backup and Replication contains a deserialization vulnerability allowing an unauthenticated user to perform remote code execution.",
+   "equipment": "Backup server (Veeam)",
+   "federal_due_date": "2024-11-07",
+   "kev_added": "2024-10-17",
+   "latest_activity": "2026-12-04",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-40711",
+   "product": "Backup & Replication",
+   "ransomware": true,
+   "reports": [
+    {
+     "published": "2026-12-04",
+     "publisher": "BleepingComputer",
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+     "published": "2026-11-13",
+     "publisher": "Securelist",
+     "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
+     "url": "https://securelist.com/esxi-ransomware/121959/"
+    }
+   ],
+   "vendor": "Veeam",
+   "vulnerability": "Veeam Backup and Replication Deserialization Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://fortiguard.fortinet.com/psirt/FG-IR-25-151"
+   ],
+   "alert_since": "2026-10-14",
+   "cisa_required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+   "cve": "CVE-2025-25257",
+   "description": "Fortinet FortiWeb contains a SQL injection vulnerability that may allow an unauthenticated attacker to execute unauthorized SQL code or commands via crafted HTTP or HTTPs requests.",
+   "equipment": "Firewall, VPN or other appliance (Fortinet)",
+   "federal_due_date": "2025-08-08",
+   "kev_added": "2025-07-18",
+   "latest_activity": "2026-12-01",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-25257",
+   "product": "FortiWeb",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-12-01",
+     "publisher": "Securelist",
+     "title": "Exploits and vulnerabilities in Q3 2026",
+     "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/"
+    },
+    {
+     "published": "2026-11-11",
+     "publisher": "Group-IB",
+     "title": "Inside The Server: 14 Months of Offensive Cyber Operations Targeting Europe",
+     "url": "https://www.group-ib.com/blog/offensive-cyber-operations-europe/"
+    },
+    {
+     "published": "2026-10-14",
+     "publisher": "Cisco Talos",
+     "title": "Break the silence: Kazakhstan-nexus UAT-6275 targets CIS government organizations",
+     "url": "https://blog.talosintelligence.com/break-the-silence-kazakhstan-nexus-uat-6275-targets-cis-government-organizations/"
+    }
+   ],
+   "vendor": "Fortinet",
+   "vulnerability": "Fortinet FortiWeb SQL Injection Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://security.paloaltonetworks.com/CVE-2026-0257"
+   ],
+   "alert_since": "2026-08-07",
+   "cisa_required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+   "cve": "CVE-2026-0257",
+   "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
+   "equipment": "Firewall or VPN (Palo Alto Networks)",
+   "federal_due_date": "2026-06-01",
+   "kev_added": "2026-05-29",
+   "latest_activity": "2026-12-01",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-0257",
+   "product": "PAN-OS",
+   "ransomware": true,
+   "reports": [
+    {
+     "published": "2026-12-01",
+     "publisher": "Securelist",
+     "title": "Exploits and vulnerabilities in Q3 2026",
+     "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/"
+    },
+    {
+     "published": "2026-11-24",
+     "publisher": "Unit 42",
+     "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+     "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/"
+    },
+    {
+     "published": "2026-11-10",
+     "publisher": "Recorded Future Insikt Group",
+     "title": "GhostFrame: A new ESXi Implant Linked to Settra Ransomware",
+     "url": "https://www.recordedfuture.com/blog/ghostframe-esxi-implant-settra-ransomware"
+    },
+    {
+     "published": "2026-11-10",
+     "publisher": "Securelist",
+     "title": "IT threat evolution in Q3 2026. Non-mobile statistics",
+     "url": "https://securelist.com/malware-report-q3-2026-pc-iot-statistics/121843/"
+    },
+    {
+     "published": "2026-11-06",
+     "publisher": "Recorded Future Insikt Group",
+     "title": "October 2026 CVE Landscape",
+     "url": "https://www.recordedfuture.com/blog/october-2026-cve-landscape"
+    },
+    {
+     "published": "2026-10-21",
+     "publisher": "Group-IB",
+     "title": "Stray Cat, Open Doors: How k0t Wanders Through the Network Edge",
+     "url": "https://www.group-ib.com/blog/stray-cat-network-edge/"
+    },
+    {
+     "published": "2026-10-21",
+     "publisher": "Unit 42",
+     "title": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619",
+     "url": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/"
+    },
+    {
+     "published": "2026-10-21",
+     "publisher": "Unit 42",
+     "title": "\u201cNext Exploit Opportunities\u201d: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities",
+     "url": "https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/"
+    },
+    {
+     "published": "2026-09-30",
+     "publisher": "Unit 42",
+     "title": "Threat Brief: NetScaler Zero Days CVE-2026-88771 and CVE-2026-88772 Exploited in the Wild (Updated September 30)",
+     "url": "https://unit42.paloaltonetworks.com/netscaler-zero-days-exploited/"
+    },
+    {
+     "published": "2026-08-07",
+     "publisher": "Recorded Future Insikt Group",
+     "title": "July 2026 CVE Landscape",
+     "url": "https://www.recordedfuture.com/blog/july-2026-cve-landscape"
+    }
+   ],
+   "vendor": "Palo Alto Networks",
+   "vulnerability": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA"
+   ],
+   "alert_since": "2026-11-30",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-134624",
+   "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
+   "equipment": "IT management (N-able)",
+   "federal_due_date": "2026-11-26",
+   "kev_added": "2026-11-23",
+   "latest_activity": "2026-11-30",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
+   "product": "MailAssure",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-30",
+     "publisher": "Check Point Research",
+     "title": "30th November \u2013 Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/"
+    }
+   ],
+   "vendor": "N-able",
+   "vulnerability": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://support.checkpoint.com/results/sk/sk1000362"
+   ],
+   "alert_since": "2026-11-13",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-123039",
+   "description": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
+   "equipment": "Firewall, VPN or other appliance (Check Point)",
+   "federal_due_date": "2026-11-16",
+   "kev_added": "2026-11-13",
+   "latest_activity": "2026-11-25",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
+   "product": "Multiple Products",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-25",
+     "publisher": "BleepingComputer",
+     "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+    },
+    {
+     "published": "2026-11-16",
+     "publisher": "Check Point Research",
+     "title": "16th November \u2013 Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/"
+    },
+    {
+     "published": "2026-11-13",
+     "publisher": "BleepingComputer",
+     "title": "Check Point warns of zero-day flaw exploited for root access",
+     "url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/"
+    },
+    {
+     "published": "2026-11-13",
+     "publisher": "BleepingComputer",
+     "title": "Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper",
+     "url": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/"
+    },
+    {
+     "published": "2026-11-12",
+     "publisher": "Check Point Research",
+     "title": "PHP2Shell Exploitation on Check Point Gateway",
+     "url": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"
+    }
+   ],
+   "vendor": "Check Point",
+   "vulnerability": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495"
+   ],
+   "alert_since": "2026-11-20",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines",
+   "cve": "CVE-2026-123890",
+   "description": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
+   "equipment": "Virtual server host or its management console (VMware ESXi, vCenter)",
+   "federal_due_date": "2026-11-23",
+   "kev_added": "2026-11-20",
+   "latest_activity": "2026-11-25",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
+   "product": "VMware vCenter",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-25",
+     "publisher": "Rapid7",
+     "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
+     "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter"
+    },
+    {
+     "published": "2026-11-24",
+     "publisher": "Rapid7",
+     "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
+     "url": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890"
+    },
+    {
+     "published": "2026-11-24",
+     "publisher": "Cyble",
+     "title": "Patching vCenter Zero-Day Is Only Step One",
+     "url": "https://cyble.com/blog/cve-2026-123890-vcenter-zero-day-patching/"
+    },
+    {
+     "published": "2026-11-20",
+     "publisher": "BleepingComputer",
+     "title": "VMware patches vCenter zero-day exploited in attacks since September",
+     "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/"
+    },
+    {
+     "published": "2026-11-19",
+     "publisher": "Rapid7",
+     "title": "CVE-2026-123890: Critical Authentication Bypass in VMware vCenter",
+     "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter"
+    },
+    {
+     "published": "2026-11-19",
+     "publisher": "Google Threat Intelligence / Mandiant",
+     "title": "ARMORY CASTLE Exploits vSphere",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"
+    }
+   ],
+   "vendor": "Broadcom",
+   "vulnerability": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014"
+   ],
+   "alert_since": "2026-11-07",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-19868",
+   "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
+   "equipment": "Firewall, VPN or other appliance (SonicWall)",
+   "federal_due_date": "2026-11-20",
+   "kev_added": "2026-11-06",
+   "latest_activity": "2026-11-25",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868",
+   "product": "SonicOS SSLVPN",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-25",
+     "publisher": "BleepingComputer",
+     "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
+    },
+    {
+     "published": "2026-11-09",
+     "publisher": "Check Point Research",
+     "title": "9th November \u2013 Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/9th-november-threat-intelligence-report/"
+    },
+    {
+     "published": "2026-11-07",
+     "publisher": "BleepingComputer",
+     "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
+    }
+   ],
+   "vendor": "SonicWall",
+   "vulnerability": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability"
+  },
+  {
+   "advisories": [],
+   "alert_since": "2026-11-13",
+   "cisa_required_action": "Apply updates per vendor instructions.",
+   "cve": "CVE-2021-21972",
+   "description": "VMware vCenter Server vSphere Client contains a remote code execution vulnerability in a vCenter Server plugin which allows an attacker with network access to port 443 to execute commands with unrestricted privileges on the underlying operating system.",
+   "equipment": "Virtual server host or its management console (VMware ESXi, vCenter)",
+   "federal_due_date": "2021-11-17",
+   "kev_added": "2021-11-03",
+   "latest_activity": "2026-11-24",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2021-21972",
+   "product": "vCenter Server",
+   "ransomware": true,
+   "reports": [
+    {
+     "published": "2026-11-24",
+     "publisher": "BleepingComputer",
+     "title": "Hackers compromise Check Point Servers in 22 organizations",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
+    },
+    {
+     "published": "2026-11-13",
+     "publisher": "Securelist",
+     "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
+     "url": "https://securelist.com/esxi-ransomware/121959/"
+    }
+   ],
+   "vendor": "VMware",
+   "vulnerability": "VMware vCenter Server Remote Code Execution Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://www.vmware.com/security/advisories/VMSA-2023-0023.html"
+   ],
+   "alert_since": "2026-11-13",
+   "cisa_required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cve": "CVE-2023-34048",
+   "description": "VMware vCenter Server contains an out-of-bounds write vulnerability in the implementation of the DCERPC protocol that allows an attacker to conduct remote code execution.",
+   "equipment": "Virtual server host or its management console (VMware ESXi, vCenter)",
+   "federal_due_date": "2024-02-12",
+   "kev_added": "2024-01-22",
+   "latest_activity": "2026-11-24",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2023-34048",
+   "product": "vCenter Server",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-24",
+     "publisher": "BleepingComputer",
+     "title": "Hackers compromise Check Point Servers in 22 organizations",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
+    },
+    {
+     "published": "2026-11-13",
+     "publisher": "Securelist",
+     "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
+     "url": "https://securelist.com/esxi-ransomware/121959/"
+    }
+   ],
+   "vendor": "VMware",
+   "vulnerability": "VMware vCenter Server Out-of-Bounds Write Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://www.beyondtrust.com/trust-center/security-advisories/bt26-05"
+   ],
+   "alert_since": "2026-10-16",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-102764",
+   "description": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
+   "equipment": "Remote support (BeyondTrust)",
+   "federal_due_date": "2026-10-19",
+   "kev_added": "2026-10-16",
+   "latest_activity": "2026-11-24",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-102764",
+   "product": "Remote Support",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-24",
+     "publisher": "Cyble",
+     "title": "Patching vCenter Zero-Day Is Only Step One",
+     "url": "https://cyble.com/blog/cve-2026-123890-vcenter-zero-day-patching/"
+    },
+    {
+     "published": "2026-11-20",
+     "publisher": "Rapid7",
+     "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries",
+     "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries"
+    },
+    {
+     "published": "2026-11-20",
+     "publisher": "BleepingComputer",
+     "title": "VMware patches vCenter zero-day exploited in attacks since September",
+     "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/"
+    },
+    {
+     "published": "2026-11-19",
+     "publisher": "Google Threat Intelligence / Mandiant",
+     "title": "ARMORY CASTLE Exploits vSphere",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"
+    },
+    {
+     "published": "2026-11-06",
+     "publisher": "Recorded Future Insikt Group",
+     "title": "October 2026 CVE Landscape",
+     "url": "https://www.recordedfuture.com/blog/october-2026-cve-landscape"
+    },
+    {
+     "published": "2026-10-30",
+     "publisher": "Rapid7",
+     "title": "Rapid7 Analysis: Unauthenticated File Upload to RCE in BeyondTrust Remote Support (CVE-2026-102764)",
+     "url": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-unauthenticated-file-upload-to-rce-in-beyondtrust-remote-support-cve-2026-102764"
+    },
+    {
+     "published": "2026-10-19",
+     "publisher": "Rapid7",
+     "title": "CVE-2026-102764: Critical BeyondTrust Remote Support Authentication Bypass Exploited in the Wild",
+     "url": "https://www.rapid7.com/blog/post/etr-cve-2026-102764-critical-beyondtrust-remote-support-authentication-bypass-exploited-in-the-wild"
+    },
+    {
+     "published": "2026-10-19",
+     "publisher": "Check Point Research",
+     "title": "19th October \u2013 Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/19th-october-threat-intelligence-report/"
+    },
+    {
+     "published": "2026-10-16",
+     "publisher": "BleepingComputer",
+     "title": "BeyondTrust patches zero-day exploited in attacks since August",
+     "url": "https://www.bleepingcomputer.com/news/security/beyondtrust-patches-zero-day-exploited-in-attacks-since-august/"
+    },
+    {
+     "published": "2026-10-15",
+     "publisher": "Google Threat Intelligence / Mandiant",
+     "title": "ARMORY CASTLE Exploits BeyondTrust",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/"
+    }
+   ],
+   "vendor": "BeyondTrust",
+   "vulnerability": "BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://www.connectwise.com/company/trust/security-bulletins/2026-09-08-screenconnect-bulletin"
+   ],
+   "alert_since": "2026-10-06",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-84869",
+   "description": "ConnectWise ScreenConnect contains both an improper privilege management and missing authorization vulnerability that may allow an attacker to transfer and execute files through an active remote session without authorization or host confirmation.",
+   "equipment": "Remote support or IT management (ConnectWise)",
+   "federal_due_date": "2026-09-14",
+   "kev_added": "2026-09-11",
+   "latest_activity": "2026-11-23",
+   "newly_exploited": false,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-84869",
+   "product": "ScreenConnect",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-23",
+     "publisher": "Huntress",
+     "title": "A Buffet of ClickFix: Lures, Infrastructure & Payloads",
+     "url": "https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure"
+    },
+    {
+     "published": "2026-11-18",
+     "publisher": "Huntress",
+     "title": "What Business Email Compromise (BEC) Looks Like & How to Catch It",
+     "url": "https://www.huntress.com/blog/what-bec-looks-like"
+    },
+    {
+     "published": "2026-11-17",
+     "publisher": "Huntress",
+     "title": "Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365",
+     "url": "https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365"
+    },
+    {
+     "published": "2026-11-16",
+     "publisher": "Huntress",
+     "title": "New Huntress Security Insights Report & Reporting Center",
+     "url": "https://www.huntress.com/blog/security-insights-report"
+    },
+    {
+     "published": "2026-11-16",
+     "publisher": "Huntress",
+     "title": "CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts",
+     "url": "https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation"
+    },
+    {
+     "published": "2026-11-16",
+     "publisher": "Huntress",
+     "title": "The AI Arena: Huntress CTF 2026 Retro",
+     "url": "https://www.huntress.com/blog/ai-arena-huntress-ctf-2026-retro"
+    },
+    {
+     "published": "2026-11-14",
+     "publisher": "Huntress",
+     "title": "Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers",
+     "url": "https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect"
+    },
+    {
+     "published": "2026-11-13",
+     "publisher": "Microsoft Threat Intelligence",
+     "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/"
+    },
+    {
+     "published": "2026-11-12",
+     "publisher": "Huntress",
+     "title": "SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds of Endpoints",
+     "url": "https://www.huntress.com/blog/sckit-worm-rogue-screenconnect"
+    },
+    {
+     "published": "2026-11-12",
+     "publisher": "BleepingComputer",
+     "title": "New worm-like 'SCKit' malware targets MSPs in ScreenConnect attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/new-worm-like-sckit-malware-targets-msps-in-screenconnect-attacks/"
+    },
+    {
+     "published": "2026-10-22",
+     "publisher": "Huntress",
+     "title": "M365 Token Spray and Replay Campaign Compromises Business Email Accounts",
+     "url": "https://www.huntress.com/blog/token-replay-spray"
+    },
+    {
+     "published": "2026-10-21",
+     "publisher": "Huntress",
+     "title": "Amazon-Themed ClickFix Campaign Serves Up Finger-Licking Malware",
+     "url": "https://www.huntress.com/blog/amazon-clickfix-finger"
+    },
+    {
+     "published": "2026-10-13",
+     "publisher": "Recorded Future Insikt Group",
+     "title": "September 2026 CVE Landscape",
+     "url": "https://www.recordedfuture.com/blog/september-2026-cve-landscape"
+    },
+    {
+     "published": "2026-10-06",
+     "publisher": "AhnLab ASEC",
+     "title": "Q3 2026 Vulnerability Trend Report",
+     "url": "https://asec.ahnlab.com/en/95741/"
+    }
+   ],
+   "vendor": "ConnectWise",
+   "vulnerability": "ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://www.synology.com/zh-tw/security/advisory/Synology_SA_24_20"
+   ],
+   "alert_since": "2026-11-18",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2024-10441",
+   "description": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
+   "equipment": "File storage (Synology)",
+   "federal_due_date": "2026-11-21",
+   "kev_added": "2026-11-18",
+   "latest_activity": "2026-11-18",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
+   "product": "DiskStation Manager (DSM)",
+   "ransomware": true,
+   "reports": [
+    {
+     "published": "2026-11-02",
+     "publisher": "BleepingComputer",
+     "title": "Synology warns of C3RB3R ransomware attacks targeting NAS devices",
+     "url": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/"
+    }
+   ],
+   "vendor": "Synology",
+   "vulnerability": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
+    "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0041.md"
+   ],
+   "alert_since": "2026-11-10",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-111560",
+   "description": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
+   "equipment": "Email security gateway or other appliance (Barracuda)",
+   "federal_due_date": "2026-11-13",
+   "kev_added": "2026-11-10",
+   "latest_activity": "2026-11-10",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
+   "product": "Multiple Products",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-10",
+     "publisher": "BleepingComputer",
+     "title": "Hackers now exploit critical Barracuda ESG flaws to gain root access",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/"
+    },
+    {
+     "published": "2026-11-09",
+     "publisher": "Check Point Research",
+     "title": "9th November \u2013 Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/9th-november-threat-intelligence-report/"
+    },
+    {
+     "published": "2026-11-03",
+     "publisher": "BleepingComputer",
+     "title": "Barracuda warns of critical flaws allowing root access to devices",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/"
+    }
+   ],
+   "vendor": "Barracuda Networks",
+   "vulnerability": "Barracuda Networks Multiple Products OS Command Injection Vulnerability"
+  },
+  {
+   "advisories": [
+    "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
+    "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0042.md"
+   ],
+   "alert_since": "2026-11-10",
+   "cisa_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cve": "CVE-2026-116606",
+   "description": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance\u2019s global configuration. This vulnerability can be chained with CVE-2026-111560.",
+   "equipment": "Email security gateway or other appliance (Barracuda)",
+   "federal_due_date": "2026-11-13",
+   "kev_added": "2026-11-10",
+   "latest_activity": "2026-11-10",
+   "newly_exploited": true,
+   "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
+   "product": "Barracuda Email Security Gateway (ESG)",
+   "ransomware": false,
+   "reports": [
+    {
+     "published": "2026-11-10",
+     "publisher": "BleepingComputer",
+     "title": "Hackers now exploit critical Barracuda ESG flaws to gain root access",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/"
+    },
+    {
+     "published": "2026-11-09",
+     "publisher": "Check Point Research",
+     "title": "9th November \u2013 Threat Intelligence Report",
+     "url": "https://research.checkpoint.com/2026/9th-november-threat-intelligence-report/"
+    },
+    {
+     "published": "2026-11-03",
+     "publisher": "BleepingComputer",
+     "title": "Barracuda warns of critical flaws allowing root access to devices",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/"
+    }
+   ],
+   "vendor": "Barracuda Networks",
+   "vulnerability": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+  }
+ ],
+ "catalog": {
+  "license": "CC0",
+  "name": "CISA Known Exploited Vulnerabilities catalog",
+  "released": "2026-12-08T17:37:16.9325Z",
+  "retrieved": "2026-12-09T18:01:29.184594+00:00",
+  "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "version": "2026.12.08"
+ },
+ "generated": "2026-12-09T18:01:29.184594+00:00",
+ "notice": "Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind. Check the vendor's advisory before you change a device. CISA's catalog is public domain (CC0); these alerts are CC BY 4.0: credit WatchmanHQ.",
+ "release": "20261209T180129Z",
+ "window_days": 30
+}
