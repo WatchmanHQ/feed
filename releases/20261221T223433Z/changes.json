@@ -1,0 +1,385 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "arcorglowhamper.com"
+    },
+    {
+      "type": "domain",
+      "value": "artex.lol"
+    },
+    {
+      "type": "domain",
+      "value": "auroraex.info"
+    },
+    {
+      "type": "domain",
+      "value": "christmasdinnerparty.brainworks.digital"
+    },
+    {
+      "type": "domain",
+      "value": "dinnerivparty.brainworks.digital"
+    },
+    {
+      "type": "domain",
+      "value": "endyeardinnerparty.brainworks.digital"
+    },
+    {
+      "type": "domain",
+      "value": "pdf-sos.com"
+    },
+    {
+      "type": "domain",
+      "value": "pdf-supoort.com"
+    },
+    {
+      "type": "domain",
+      "value": "sync.microsoftupdateonline.com"
+    },
+    {
+      "type": "domain",
+      "value": "t.leekzz.com"
+    },
+    {
+      "type": "domain",
+      "value": "telemetrie.live"
+    },
+    {
+      "type": "domain",
+      "value": "turboember.com"
+    },
+    {
+      "type": "domain",
+      "value": "veridiaecso.com"
+    },
+    {
+      "type": "domain",
+      "value": "vertexlnsights.com"
+    },
+    {
+      "type": "ip",
+      "value": "109.238.87.4"
+    },
+    {
+      "type": "ip",
+      "value": "134.122.128.145"
+    },
+    {
+      "type": "ip",
+      "value": "134.122.130.202"
+    },
+    {
+      "type": "ip",
+      "value": "179.43.171.202"
+    },
+    {
+      "type": "ip",
+      "value": "185.221.227.209"
+    },
+    {
+      "type": "ip",
+      "value": "186.241.121.142"
+    },
+    {
+      "type": "ip",
+      "value": "186.244.247.196"
+    },
+    {
+      "type": "ip",
+      "value": "190.47.106.10"
+    },
+    {
+      "type": "ip",
+      "value": "191.243.36.45"
+    },
+    {
+      "type": "ip",
+      "value": "200.125.32.102"
+    },
+    {
+      "type": "ip",
+      "value": "203.161.44.206"
+    },
+    {
+      "type": "ip",
+      "value": "206.187.222.163"
+    },
+    {
+      "type": "ip",
+      "value": "209.74.64.63"
+    },
+    {
+      "type": "ip",
+      "value": "209.87.167.215"
+    },
+    {
+      "type": "ip",
+      "value": "23.166.88.228"
+    },
+    {
+      "type": "ip",
+      "value": "23.166.88.28"
+    },
+    {
+      "type": "ip",
+      "value": "23.95.123.68"
+    },
+    {
+      "type": "ip",
+      "value": "38.102.85.181"
+    },
+    {
+      "type": "ip",
+      "value": "38.75.137.171"
+    },
+    {
+      "type": "ip",
+      "value": "45.133.7.5"
+    },
+    {
+      "type": "ip",
+      "value": "67.220.85.202"
+    },
+    {
+      "type": "ip",
+      "value": "81.2.176.147"
+    },
+    {
+      "type": "ip",
+      "value": "87.249.157.194"
+    },
+    {
+      "type": "sha256",
+      "value": "ce751ef5ba6731fc8d3ba19079e96bad61c6d14913f02d3af3a503f12fe7a6f3"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "bobroviysmex.shop",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "bomboclat.rest",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "dojaekrt.forum",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "ftp.vietnam852.com",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "i.vietnam852.com",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "megchartedbk7.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "multiroblox.app",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "onlineview365.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "piska-sosidka-govno.asia",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "rbxflux.icu",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "readonline365.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "recap-check.org",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "roshade.app",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "thatawful.boutique",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "viewdocument.live",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "md5",
+      "value": "02d43e18172ed9a1be8edc44781228ba",
+      "why": "analyst override on 2026-12-21: suppress (an example of a session token the malware makes afresh each time; it is not the hash of a file)"
+    },
+    {
+      "type": "md5",
+      "value": "1734921cbeac097f652d25fe962707ce",
+      "why": "analyst override on 2026-12-21: hunt (part of the user-agent text the malware sends, not the hash of a file; worth searching for in proxy logs)"
+    },
+    {
+      "type": "md5",
+      "value": "660e82db8e57f5065b916f77739f1e9d",
+      "why": "analyst override on 2026-12-21: hunt (part of the user-agent text the malware sends, not the hash of a file; worth searching for in proxy logs)"
+    },
+    {
+      "type": "md5",
+      "value": "6d6c646e664c595246466a4a64464a51",
+      "why": "analyst override on 2026-12-21: suppress (an encryption key written inside a script, not the hash of a file; it names no file to block)"
+    },
+    {
+      "type": "md5",
+      "value": "76e6f6c63756479726e6565647879637",
+      "why": "analyst override on 2026-12-21: suppress (a fixed value the malware uses for encryption, written in hex; it is not the hash of a file)"
+    },
+    {
+      "type": "md5",
+      "value": "7c00a38569a8471083b6b34e1511b9de",
+      "why": "analyst override on 2026-12-21: hunt (the ID of a cloud deployment the attackers set up, not the hash of a file)"
+    },
+    {
+      "type": "md5",
+      "value": "82760b84f1d703d596c79b88ba4fac1e",
+      "why": "analyst override on 2026-12-21: hunt (the name of a named pipe the malware opens, not the hash of a file; worth searching for in endpoint logs)"
+    },
+    {
+      "type": "md5",
+      "value": "872d515ea17b4e6c3abca9752c706242",
+      "why": "analyst override on 2026-12-21: hunt (part of the web address of a lure page, not the hash of a file; worth searching for in proxy logs)"
+    },
+    {
+      "type": "md5",
+      "value": "b92c65af386ed772972b43cab0d55a4a",
+      "why": "analyst override on 2026-12-21: hunt (a password hash written inside the attackers' web shell, not the hash of a file; worth searching for inside files on a server)"
+    },
+    {
+      "type": "md5",
+      "value": "bec6caa208da998f4f9a9b24643ff6c4",
+      "why": "analyst override on 2026-12-21: hunt (part of the user-agent text the malware sends, not the hash of a file; worth searching for in proxy logs)"
+    },
+    {
+      "type": "md5",
+      "value": "bfcedbc1831779921a0ee2cfaee004f2",
+      "why": "analyst override on 2026-12-21: hunt (a password hash written inside the attackers' web shell, not the hash of a file; worth searching for inside files on a server)"
+    },
+    {
+      "type": "md5",
+      "value": "cd8302542f494f4d8fbcb2d21425b316",
+      "why": "analyst override on 2026-12-21: hunt (the name of a resource stored inside the malware, not the hash of a file)"
+    },
+    {
+      "type": "md5",
+      "value": "f4bb8c7e15d8b98d535eb20b09176b3d",
+      "why": "analyst override on 2026-12-21: suppress (a text string the malware turns into an encryption key, not the hash of a file; it names no file to block)"
+    },
+    {
+      "type": "md5",
+      "value": "fcf6d977e6ea159fe471a5c56d2d3eb2",
+      "why": "analyst override on 2026-12-21: hunt (part of the user-agent text the malware sends, not the hash of a file; worth searching for in proxy logs)"
+    },
+    {
+      "type": "sha1",
+      "value": "08a69dd233ac6f4b83aff34cfcb2984590e2670a",
+      "why": "analyst override on 2026-12-21: suppress (a research team's own reference number for the malware, quoted from a detection rule; it is not the hash of a file)"
+    },
+    {
+      "type": "sha1",
+      "value": "bdf3779ddc10f241603be57a90865b680cde8c31",
+      "why": "analyst override on 2026-12-21: hunt (a commit ID from the repository that hosted the payload, shown in a web header; it is not the hash of a file)"
+    },
+    {
+      "type": "sha256",
+      "value": "0e0a647b3156d430cd70ad5a430277dc99014d069940a64d9db1ecd60ca00467",
+      "why": "analyst override on 2026-12-21: hunt (the hash of one resource inside a program, quoted from a detection rule; no file scanner will match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "2d7285c93866597e28c4686194456e9a6eb22fe80287461990da13dab1a9e0b5",
+      "why": "analyst override on 2026-12-21: hunt (listed in its report beside a decoy website, among server details; nothing says it is the hash of a file)"
+    },
+    {
+      "type": "sha256",
+      "value": "3fb63f17bf5581f478b90588c2d01823a6b1e104dda4c5fa3c82340a587e68f3",
+      "why": "analyst override on 2026-12-21: hunt (the hash of a web page the attackers' servers show, not of a file; it can be searched for in internet scan data)"
+    },
+    {
+      "type": "sha256",
+      "value": "46ac289ce0c13666de616446f5d5a68da8bd150f4f065c3bec02f63776d3899c",
+      "why": "analyst override on 2026-12-21: hunt (the fingerprint of a certificate on the attackers' server, not of a file; worth searching for in network logs, since a file scanner will not match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "4e218e70afdbb116209ec0ebe8fc556e296e69648aa4e0425b83c0e863a8fee5",
+      "why": "analyst override on 2026-12-21: hunt (the fingerprint of a certificate on the attackers' server, not of a file; worth searching for in network logs, since a file scanner will not match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "4fe8bec780537aa223406965415c1f85e83eec1f4e2181cf82e2a7b7516026e6",
+      "why": "analyst override on 2026-12-21: hunt (the hash of a web page the attackers' servers show, not of a file; it can be searched for in internet scan data)"
+    },
+    {
+      "type": "sha256",
+      "value": "58ed0431455a1d354369206a1197d1acfcd3e0946cdc733bee50573867fda444",
+      "why": "analyst override on 2026-12-21: hunt (the hash of one resource inside a program, quoted from a detection rule; no file scanner will match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "7d766942ef34542cee39c852286599958c4c2e23187010c4d38dbf88fcb40bf8",
+      "why": "analyst override on 2026-12-21: hunt (the fingerprint of a certificate on the attackers' server, not of a file; worth searching for in network logs, since a file scanner will not match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "8e5546c83d764e1287b55cbe868a45344a6f0afa9782d798d03b2b7cfc53ec38",
+      "why": "analyst override on 2026-12-21: hunt (the hash of a web page the attackers' servers show, not of a file; it can be searched for in internet scan data)"
+    },
+    {
+      "type": "sha256",
+      "value": "a56da1901cf6cabf8e94755bc3bcfacb9b5164df8f241e8774b8865afd4656e9",
+      "why": "analyst override on 2026-12-21: hunt (the fingerprint of a certificate on the attackers' server, not of a file; worth searching for in network logs, since a file scanner will not match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "b0199da4b67416f24f3d235b4d6d64d2b9cff96f3e38141e3920b90b5bf633e6",
+      "why": "analyst override on 2026-12-21: hunt (the fingerprint of a certificate on the attackers' server, not of a file; worth searching for in network logs, since a file scanner will not match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "b3f0b226d45eb4af7f24e7a8d9f701b5b29c26326be0a507db171ad2aa1205c7",
+      "why": "analyst override on 2026-12-21: hunt (the fingerprint of a certificate on the attackers' server, not of a file; worth searching for in network logs, since a file scanner will not match it)"
+    },
+    {
+      "type": "url",
+      "value": "http://site.vietnam852.com:88/down.exe",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "url",
+      "value": "https://readonline365.com/view/image.png",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261221T153204Z",
+  "release": "20261221T223433Z"
+}

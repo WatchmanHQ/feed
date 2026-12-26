@@ -1,0 +1,300 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "drivewindows.com"
+    },
+    {
+      "type": "domain",
+      "value": "localaiphotoshop.com"
+    },
+    {
+      "type": "ip",
+      "value": "104.34.182.166"
+    },
+    {
+      "type": "ip",
+      "value": "108.204.95.81"
+    },
+    {
+      "type": "ip",
+      "value": "113.44.130.39"
+    },
+    {
+      "type": "ip",
+      "value": "115.231.176.128"
+    },
+    {
+      "type": "ip",
+      "value": "120.199.9.131"
+    },
+    {
+      "type": "ip",
+      "value": "129.226.91.205"
+    },
+    {
+      "type": "ip",
+      "value": "130.12.182.25"
+    },
+    {
+      "type": "ip",
+      "value": "130.94.109.54"
+    },
+    {
+      "type": "ip",
+      "value": "144.208.127.163"
+    },
+    {
+      "type": "ip",
+      "value": "149.104.111.81"
+    },
+    {
+      "type": "ip",
+      "value": "149.104.83.63"
+    },
+    {
+      "type": "ip",
+      "value": "154.66.106.155"
+    },
+    {
+      "type": "ip",
+      "value": "156.238.235.191"
+    },
+    {
+      "type": "ip",
+      "value": "156.240.9.93"
+    },
+    {
+      "type": "ip",
+      "value": "162.35.108.23"
+    },
+    {
+      "type": "ip",
+      "value": "170.205.31.53"
+    },
+    {
+      "type": "ip",
+      "value": "172.105.169.125"
+    },
+    {
+      "type": "ip",
+      "value": "182.255.88.100"
+    },
+    {
+      "type": "ip",
+      "value": "194.36.247.72"
+    },
+    {
+      "type": "ip",
+      "value": "198.200.58.21"
+    },
+    {
+      "type": "ip",
+      "value": "2.57.122.12"
+    },
+    {
+      "type": "ip",
+      "value": "2.57.122.129"
+    },
+    {
+      "type": "ip",
+      "value": "203.91.76.102"
+    },
+    {
+      "type": "ip",
+      "value": "39.109.109.18"
+    },
+    {
+      "type": "ip",
+      "value": "45.61.129.114"
+    },
+    {
+      "type": "ip",
+      "value": "47.97.197.89"
+    },
+    {
+      "type": "ip",
+      "value": "48.102.239.2"
+    },
+    {
+      "type": "ip",
+      "value": "68.164.5.179"
+    },
+    {
+      "type": "ip",
+      "value": "69.48.229.90"
+    },
+    {
+      "type": "ip",
+      "value": "70.34.206.199"
+    },
+    {
+      "type": "ip",
+      "value": "91.92.43.233"
+    },
+    {
+      "type": "md5",
+      "value": "04998b481f41ea8121aea8fc2a7fbafc"
+    },
+    {
+      "type": "sha256",
+      "value": "252e15d1ecbe64f51a634a0ce8903021c7c46ac0cae695f6dd86f298da064541"
+    },
+    {
+      "type": "sha256",
+      "value": "27fcf6a7d45a6ccb40ad30fb6b90cce3e68d8a204929b0c23ced42b0bff87ce7"
+    },
+    {
+      "type": "sha256",
+      "value": "2d21e9a8eb5c3ce00c1e24486c2553aedc05797c79b63dd7be259a5f1aa063ef"
+    },
+    {
+      "type": "sha256",
+      "value": "42f6ad2519861fa5a4b95ec8bebc6f37c600c6f68acccb1410e0becf990603c7"
+    },
+    {
+      "type": "sha256",
+      "value": "5be9980c1aa1856b038f28530fb29263de45f38526139504dca9a48ee5d27da2"
+    },
+    {
+      "type": "sha256",
+      "value": "5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71"
+    },
+    {
+      "type": "sha256",
+      "value": "74e4899e69fefb32e1655dc637601fbd5b9902cc8e302d437e872017d8ddff09"
+    },
+    {
+      "type": "sha256",
+      "value": "802d0178d4577b71094561bf590cb682c0fb4fcb8d5797e6ad4c2ade4f23edb9"
+    },
+    {
+      "type": "sha256",
+      "value": "8f88e784da8eb0a402c5f4ff9acd384803ed9b6de124f859ffb34863d486c1e4"
+    },
+    {
+      "type": "sha256",
+      "value": "9e67026e84ad210d6a5e4d759c02aa99cb9b0dd891fd83103146e42f7dc8b242"
+    },
+    {
+      "type": "sha256",
+      "value": "acf5781b5223ee3ffafcdf52a90e98dca07ed67b408a4e27e3cf71c2f7bc574c"
+    },
+    {
+      "type": "sha256",
+      "value": "b1b6274ec7e6d31ac263a5a00742d879c2376654e2bd67024faf406382fceae2"
+    },
+    {
+      "type": "sha256",
+      "value": "b67e9477a0abebe0d9eafdb295c6f085dd8f003f368c138e5529f9e3e728ec6a"
+    },
+    {
+      "type": "sha256",
+      "value": "c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16"
+    },
+    {
+      "type": "sha256",
+      "value": "c41c842d9797efa7f26197b5c878f4eaad740f32ec482c0822578a3b8f36c112"
+    },
+    {
+      "type": "sha256",
+      "value": "dffb8d9dabf39a4c7acde03b7874cd697293aaa0526be7363fe3c68e1e72b764"
+    },
+    {
+      "type": "sha256",
+      "value": "e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722"
+    },
+    {
+      "type": "sha256",
+      "value": "f2bd7ec9ba13e1ce0ccb4249b8472518423207a4d0f5a09d83713ef04bd6d2a4"
+    },
+    {
+      "type": "url",
+      "value": "http://180.71.194.241:5999/s"
+    },
+    {
+      "type": "url",
+      "value": "http://182.255.88.100/install-1.bat"
+    },
+    {
+      "type": "url",
+      "value": "http://2.57.122.129:9099/inst787795.hta"
+    },
+    {
+      "type": "url",
+      "value": "http://64.204.80.111/VMWare.exe"
+    },
+    {
+      "type": "url",
+      "value": "https://localaiphotoshop.com/files/rns.exe"
+    },
+    {
+      "type": "url",
+      "value": "https://near-copper-alligator.myfilebase.com/ipfs/QmPkifwT7mQMdgm7Cs8ppLyMAb15XMcvVU5qfhfT8B2YUW"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "avela.top",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "bmap.top",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "canacedesotogroup.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "ctr-wooding.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "gcotoncovingtoncontracting.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "geliang.top",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "glafondbottamconstruction.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "js-static.cfd",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "zrs-wooding.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "ip",
+      "value": "185.99.255.28",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "46.8.236.121",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "91.210.108.180",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261210T195224Z",
+  "release": "20261211T210241Z"
+}

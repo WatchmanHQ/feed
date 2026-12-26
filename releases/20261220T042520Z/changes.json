@@ -1,0 +1,72 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "www.ll0c.top"
+    },
+    {
+      "type": "ip",
+      "value": "103.212.99.190"
+    },
+    {
+      "type": "ip",
+      "value": "141.95.72.59"
+    },
+    {
+      "type": "ip",
+      "value": "144.31.6.10"
+    },
+    {
+      "type": "ip",
+      "value": "15.235.234.220"
+    },
+    {
+      "type": "ip",
+      "value": "156.246.93.111"
+    },
+    {
+      "type": "ip",
+      "value": "169.197.142.15"
+    },
+    {
+      "type": "ip",
+      "value": "180.188.16.105"
+    },
+    {
+      "type": "ip",
+      "value": "180.210.220.54"
+    },
+    {
+      "type": "sha1",
+      "value": "88e8935c9f1615963a9fab2e895dea0ffb2e8a35"
+    },
+    {
+      "type": "sha256",
+      "value": "187589387605f7975f2c7bd087e9af4d9599c9e8071cb121c2070b17aa9bd753"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "url",
+      "value": "https://icci-sa.com/xgov",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://icci-sa.com/xgov/",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://icci-sa.com/xgov/social_secur1tiy_administr3tion.php",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://icci-sa.com/xgov/social_secur1tiy_administr3tion.php?download=exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261220T002856Z",
+  "release": "20261220T042520Z"
+}

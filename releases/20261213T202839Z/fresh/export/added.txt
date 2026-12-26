@@ -1,0 +1,7 @@
+http://149.104.111.81/hit
+http://149.104.111.81/nw2.exe
+http://149.104.111.81/x/fa37eeab
+http://149.104.111.81/xt/
+http://167.172.148.209:80/7d7f94ffc8.ps1
+http://45.86.68.64/1.ps1
+https://td-pool-01.f1push-eino.workers.dev/pool

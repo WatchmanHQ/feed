@@ -1,0 +1,9 @@
+178.16.54.129
+199.19.95.67
+199.19.95.68
+31.77.229.35
+85.11.168.45
+91.92.240.238
+http://40.124.169.27/dl.php?f=NotaFiscal...&k=nfe_valid_access_key_2026_secure
+http://5.230.249.49/dl.php?f=cresol.exe&k=chave_tecl_cresol
+http://5.230.249.49/dl.php?f=payed.exe

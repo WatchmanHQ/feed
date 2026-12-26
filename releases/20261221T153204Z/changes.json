@@ -1,0 +1,229 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "defaultaccess.com"
+    },
+    {
+      "type": "domain",
+      "value": "diagnosticoacesso.com"
+    },
+    {
+      "type": "domain",
+      "value": "ingest.zki.lol"
+    },
+    {
+      "type": "domain",
+      "value": "msidweb.com"
+    },
+    {
+      "type": "ip",
+      "value": "114.66.36.40"
+    },
+    {
+      "type": "ip",
+      "value": "177.104.169.18"
+    },
+    {
+      "type": "ip",
+      "value": "177.231.251.14"
+    },
+    {
+      "type": "ip",
+      "value": "179.43.175.22"
+    },
+    {
+      "type": "ip",
+      "value": "186.190.215.154"
+    },
+    {
+      "type": "ip",
+      "value": "189.105.65.64"
+    },
+    {
+      "type": "ip",
+      "value": "195.133.74.82"
+    },
+    {
+      "type": "ip",
+      "value": "200.125.32.10"
+    },
+    {
+      "type": "ip",
+      "value": "86.106.87.134"
+    },
+    {
+      "type": "md5",
+      "value": "979982c2b41f7aa17aa3acc79b470aa2"
+    },
+    {
+      "type": "md5",
+      "value": "a90e6fa01a309d6dc5dfc37b3ef5edfe"
+    },
+    {
+      "type": "md5",
+      "value": "bbba4243dd0bb8a3f8dc2bad5deae804"
+    },
+    {
+      "type": "sha1",
+      "value": "026e560754cbd71c9c11c20ea9c5998af40c0b80"
+    },
+    {
+      "type": "sha256",
+      "value": "1bedcc884b374dfed1da02f21e38f3d7df8c3c0e3b0914b2f2b15c527e95b5e5"
+    },
+    {
+      "type": "sha256",
+      "value": "2c73196ddf7d8167db43c59c60f45aab89122cb2d5dc8ac69f74e80b57ca8bb2"
+    },
+    {
+      "type": "sha256",
+      "value": "33e2972836180534766168e6971e8ac2ec098b849bba6fa6de45499e6d86bad0"
+    },
+    {
+      "type": "sha256",
+      "value": "3cd0bbe3e4729d8ffd540d6c84e1c2cb087e278e0d59666cc8146ad75ee45e5d"
+    },
+    {
+      "type": "sha256",
+      "value": "71ffcdf3d2720589acae0334a01429bfc4e71c30c453564f31be1d7c59146589"
+    },
+    {
+      "type": "url",
+      "value": "http://204.44.93.81/27/secured_stub.ps1?IMAGE.PNG"
+    },
+    {
+      "type": "url",
+      "value": "http://204.44.93.81/E?etbrains.com/clion/promo/?Msclkid=82308686b1a41bde3f4bec7d2e18ce07&utm_source=bing&utm_medium=cpc&utm_campaign=apac_en_in_clion_ai_search&utm_term=a"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "adoptionsanjose.com",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "arubanetworks-inc.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "asia.adoptionsanjose.com",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "aviationpioneers.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "checkingweb.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "corporate-sync-gate.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "datamons.org",
+      "why": "reported as payload delivery; passed every safety check / 2 publishers, but some cite one another: counted as 1 independent source / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "docsendsr.online",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "documentationreviewdocument2026review.sbs",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "documentensono.sbs",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "downloaddocumentcontechbuilding.sbs",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "efaxdoc.auth.outlook2026common.copilos26.ikextal-co-kr.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "emsafetoproceedtaward.top",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "lampadasdeslgn.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "legacy-bridge-node.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "maillive.sbs",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "pdfdocshared.auth.outlook2026common.copilos26.ikextal-co-kr.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "pdfsecurtoview.cfd",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "pdfsecurtoview.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "pdfsecurtoview.sbs",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "pdfsecurtoview365.cfd",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "selectivelife03.sbs",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "stubborn-academy.icu",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "unitadrentals.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "usa.adoptionsanjose.com",
+      "why": "reported as c2; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    }
+  ],
+  "previous_release": "20261221T042530Z",
+  "release": "20261221T153204Z"
+}

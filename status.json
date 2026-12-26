@@ -1,0 +1,388 @@
+{
+  "checked": "2026-12-26T04:25:15.818619+00:00",
+  "collector": "2.1.0",
+  "counts": {
+    "blocking": 6106,
+    "compromise_check": 429,
+    "confident": 187,
+    "confident_by_path": {
+      "attacker-registered": 64,
+      "corroborated": 124
+    },
+    "enrichment": 8823,
+    "fresh": 249,
+    "hunting": 7682,
+    "named_in_attacks_not_blocked": 441,
+    "patch_now": 19,
+    "suppressed": 21,
+    "validation": {
+      "BLOCK_CANDIDATE": 6106,
+      "REVIEW": 509,
+      "TAKEN_DOWN": 429
+    }
+  },
+  "feeds": {
+    "ANY.RUN": {
+      "articles": 10,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T09:02:20+00:00",
+      "ok": true
+    },
+    "AhnLab ASEC": {
+      "articles": 30,
+      "articles_with_indicators": 6,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T15:00:00+00:00",
+      "ok": true
+    },
+    "Arctic Wolf": {
+      "articles": 10,
+      "articles_with_indicators": 0,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-21T13:45:31+00:00",
+      "ok": true
+    },
+    "Bitdefender Labs": {
+      "articles": 15,
+      "articles_with_indicators": 12,
+      "new_or_changed": 0,
+      "newest_article": "2026-11-26T08:55:20+00:00",
+      "ok": true
+    },
+    "BleepingComputer": {
+      "articles": 15,
+      "articles_with_indicators": 1,
+      "new_or_changed": 1,
+      "newest_article": "2026-12-25T10:21:32-05:00",
+      "ok": true
+    },
+    "Censys": {
+      "articles": 10,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-18T14:27:50+00:00",
+      "ok": true
+    },
+    "Check Point Research": {
+      "articles": 15,
+      "articles_with_indicators": 6,
+      "new_or_changed": 1,
+      "newest_article": "2026-12-21T17:23:50+00:00",
+      "ok": true
+    },
+    "Cisco Talos": {
+      "articles": 15,
+      "articles_with_indicators": 7,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-17T19:00:00+00:00",
+      "ok": true
+    },
+    "Cyble": {
+      "articles": 10,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T04:10:19+00:00",
+      "ok": true
+    },
+    "Darktrace": {
+      "articles": 30,
+      "articles_with_indicators": 7,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-01T10:14:00+00:00",
+      "ok": true
+    },
+    "Datadog Security Labs": {
+      "articles": 30,
+      "articles_with_indicators": 9,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-18T00:00:00+00:00",
+      "ok": true
+    },
+    "ESET WeLiveSecurity": {
+      "articles": 30,
+      "articles_with_indicators": 4,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T09:51:35+00:00",
+      "ok": true
+    },
+    "Elastic Security Labs": {
+      "articles": 30,
+      "articles_with_indicators": 8,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T15:20:07+00:00",
+      "ok": true
+    },
+    "Fortinet Threat Research": {
+      "articles": 10,
+      "articles_with_indicators": 8,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-17T14:00:00+00:00",
+      "ok": true
+    },
+    "Gen Digital": {
+      "articles": 10,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T15:36:01+00:00",
+      "ok": true
+    },
+    "Google Threat Intelligence / Mandiant": {
+      "articles": 20,
+      "articles_with_indicators": 8,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-10T10:00:00+00:00",
+      "ok": true
+    },
+    "Group-IB": {
+      "articles": 30,
+      "articles_with_indicators": 14,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T08:00:00+00:00",
+      "ok": true
+    },
+    "Huntress": {
+      "articles": 30,
+      "articles_with_indicators": 8,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T14:00:00+00:00",
+      "ok": true
+    },
+    "Infoblox Threat Intel": {
+      "consecutive_failures": 62,
+      "error": "HTTP Error 404: Not Found",
+      "failing_since": "2026-11-06T12:13:44.740665+00:00",
+      "ok": false
+    },
+    "Jamf Threat Labs": {
+      "articles": 30,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-15T16:54:00+00:00",
+      "ok": true
+    },
+    "K7 Labs": {
+      "articles": 1,
+      "articles_with_indicators": 1,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-03T09:36:08+00:00",
+      "ok": true
+    },
+    "KrebsOnSecurity": {
+      "articles": 10,
+      "articles_with_indicators": 1,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-21T23:05:56+00:00",
+      "ok": true
+    },
+    "Lab52": {
+      "articles": 6,
+      "articles_with_indicators": 1,
+      "new_or_changed": 0,
+      "newest_article": "2026-10-05T15:03:58+00:00",
+      "ok": true
+    },
+    "Malware Traffic Analysis": {
+      "articles": 10,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-11T01:12:00+00:00",
+      "ok": true
+    },
+    "Malwarebytes Labs": {
+      "articles": 20,
+      "articles_with_indicators": 0,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-24T11:49:33+00:00",
+      "ok": true
+    },
+    "Microsoft Threat Intelligence": {
+      "articles": 10,
+      "articles_with_indicators": 6,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T22:22:29+00:00",
+      "ok": true
+    },
+    "NVISO Labs": {
+      "articles": 10,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-17T10:53:40+00:00",
+      "ok": true
+    },
+    "Netskope": {
+      "articles": 20,
+      "articles_with_indicators": 0,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-21T08:00:13+00:00",
+      "ok": true
+    },
+    "Objective-See": {
+      "articles": 9,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-10-18T00:00:00+00:00",
+      "ok": true,
+      "undated_skipped": 81
+    },
+    "Proofpoint Threat Insight": {
+      "articles": 10,
+      "articles_with_indicators": 6,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-21T06:47:50-08:00",
+      "ok": true
+    },
+    "Rapid7": {
+      "articles": 20,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T17:17:56+00:00",
+      "ok": true
+    },
+    "Recorded Future Insikt Group": {
+      "articles": 30,
+      "articles_with_indicators": 2,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-18T00:00:00+00:00",
+      "ok": true
+    },
+    "Red Canary": {
+      "articles": 10,
+      "articles_with_indicators": 5,
+      "new_or_changed": 0,
+      "newest_article": "2026-08-20T20:09:55+00:00",
+      "ok": true
+    },
+    "ReversingLabs": {
+      "articles": 30,
+      "articles_with_indicators": 16,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T17:00:00+00:00",
+      "ok": true
+    },
+    "SANS Internet Storm Center": {
+      "articles": 10,
+      "articles_with_indicators": 1,
+      "new_or_changed": 1,
+      "newest_article": "2026-12-25T10:15:10+00:00",
+      "ok": true
+    },
+    "Securelist": {
+      "articles": 10,
+      "articles_with_indicators": 4,
+      "new_or_changed": 2,
+      "newest_article": "2026-12-24T08:00:08+00:00",
+      "ok": true
+    },
+    "Sekoia": {
+      "articles": 30,
+      "articles_with_indicators": 6,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T09:00:00+00:00",
+      "ok": true
+    },
+    "SentinelLabs": {
+      "articles": 10,
+      "articles_with_indicators": 4,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-16T14:00:00+00:00",
+      "ok": true
+    },
+    "Seqrite": {
+      "articles": 10,
+      "articles_with_indicators": 3,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-21T06:16:43+00:00",
+      "ok": true
+    },
+    "Silent Push": {
+      "articles": 10,
+      "articles_with_indicators": 6,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T18:20:54+00:00",
+      "ok": true
+    },
+    "Socket": {
+      "articles": 10,
+      "articles_with_indicators": 5,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T21:14:55.985000+00:00",
+      "ok": true
+    },
+    "Sophos Threat Research": {
+      "articles": 15,
+      "articles_with_indicators": 7,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T00:00:00+00:00",
+      "ok": true
+    },
+    "Sucuri": {
+      "articles": 11,
+      "articles_with_indicators": 0,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-22T20:55:09+00:00",
+      "ok": true
+    },
+    "Symantec Threat Intelligence": {
+      "articles": 10,
+      "articles_with_indicators": 6,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-17T11:00:00+00:00",
+      "ok": true
+    },
+    "The DFIR Report": {
+      "articles": 7,
+      "articles_with_indicators": 7,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-14T14:44:06+00:00",
+      "ok": true
+    },
+    "Trend Micro Research": {
+      "articles": 30,
+      "articles_with_indicators": 14,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-04T00:00:00+00:00",
+      "ok": true
+    },
+    "Unit 42": {
+      "articles": 15,
+      "articles_with_indicators": 3,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-23T23:00:36+00:00",
+      "ok": true
+    },
+    "Volexity": {
+      "articles": 8,
+      "articles_with_indicators": 8,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-10T17:49:55+00:00",
+      "ok": true
+    },
+    "Zscaler ThreatLabz": {
+      "articles": 30,
+      "articles_with_indicators": 19,
+      "new_or_changed": 0,
+      "newest_article": "2026-12-17T17:41:24+00:00",
+      "ok": true
+    }
+  },
+  "last_good_release": "20261226T042515Z",
+  "newest_article_age_days": 0.5,
+  "patch_now": {
+    "alerts": 19,
+    "catalog_read": "2026-12-26T04:25:15.818619+00:00",
+    "catalog_version": "2026.12.23"
+  },
+  "problems": [],
+  "release": "20261226T042515Z",
+  "safelist_age_days": {
+    "cdn_ranges.txt": 0,
+    "public_suffixes.txt": 0,
+    "tranco.txt": 0
+  },
+  "status": "ok",
+  "valid_until": "2026-12-29T04:25:15.818619+00:00",
+  "warnings": [
+    "feed Infoblox Threat Intel has failed 62 runs in a row since 2026-11-06: HTTP Error 404: Not Found"
+  ]
+}

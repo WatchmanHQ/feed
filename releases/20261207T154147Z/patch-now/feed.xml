@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>WatchmanHQ: patch now</title>
+  <subtitle>Flaws attackers are exploiting (CISA's Known Exploited Vulnerabilities catalog) in equipment small firms run, named in recent threat reports.</subtitle>
+  <id>tag:watchmanhq.com,2026:patch-now</id>
+  <link rel="self" href="https://watchmanhq.com/feed/patch-now/feed.xml"/>
+  <link rel="alternate" href="https://watchmanhq.com/watch/patch-now/"/>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author><name>WatchmanHQ</name><uri>https://watchmanhq.com</uri></author>
+  <rights>Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind. Check the vendor's advisory before you change a device. CISA's catalog is public domain (CC0); these alerts are CC BY 4.0: credit WatchmanHQ.</rights>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2024-40711</id>
+    <title>Exploited again: Veeam Backup &amp; Replication (CVE-2024-40711)</title>
+    <link rel="alternate" href="https://www.veeam.com/kb4649"/>
+    <published>2026-11-13T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Backup server (Veeam)"/>
+    <summary>Backup server (Veeam). Veeam Backup and Replication Deserialization Vulnerability. Veeam Backup and Replication contains a deserialization vulnerability allowing an unauthenticated user to perform remote code execution. CISA listed it as exploited on 2024-10-17, and it is used in ransomware attacks. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: BleepingComputer, 2026-12-04; Securelist, 2026-11-13.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2025-25257</id>
+    <title>Exploited again: Fortinet FortiWeb (CVE-2025-25257)</title>
+    <link rel="alternate" href="https://fortiguard.fortinet.com/psirt/FG-IR-25-151"/>
+    <published>2026-10-14T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="Firewall, VPN or other appliance (Fortinet)"/>
+    <summary>Firewall, VPN or other appliance (Fortinet). Fortinet FortiWeb SQL Injection Vulnerability. Fortinet FortiWeb contains a SQL injection vulnerability that may allow an unauthenticated attacker to execute unauthorized SQL code or commands via crafted HTTP or HTTPs requests. CISA listed it as exploited on 2025-07-18. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: Securelist, 2026-12-01; Group-IB, 2026-11-11; Cisco Talos, 2026-10-14.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2026-0257</id>
+    <title>Exploited again: Palo Alto Networks PAN-OS (CVE-2026-0257)</title>
+    <link rel="alternate" href="https://security.paloaltonetworks.com/CVE-2026-0257"/>
+    <published>2026-08-07T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="Firewall or VPN (Palo Alto Networks)"/>
+    <summary>Firewall or VPN (Palo Alto Networks). Palo Alto Networks PAN-OS Authentication Bypass Vulnerability. Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection. CISA listed it as exploited on 2026-05-29, and it is used in ransomware attacks. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: Securelist, 2026-12-01; Unit 42, 2026-11-24; Recorded Future Insikt Group, 2026-11-10; Securelist, 2026-11-10; Recorded Future Insikt Group, 2026-11-06 and 5 more.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2026-134624</id>
+    <title>Patch now: N-able MailAssure (CVE-2026-134624)</title>
+    <link rel="alternate" href="https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA"/>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="IT management (N-able)"/>
+    <summary>IT management (N-able). N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability. N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services. CISA listed it as exploited on 2026-11-23. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: Check Point Research, 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2026-123039</id>
+    <title>Patch now: Check Point Multiple Products (CVE-2026-123039)</title>
+    <link rel="alternate" href="https://support.checkpoint.com/results/sk/sk1000362"/>
+    <published>2026-11-13T00:00:00Z</published>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <category term="Firewall, VPN or other appliance (Check Point)"/>
+    <summary>Firewall, VPN or other appliance (Check Point). Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability. Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root. CISA listed it as exploited on 2026-11-13. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: BleepingComputer, 2026-11-25; Check Point Research, 2026-11-16; BleepingComputer, 2026-11-13; BleepingComputer, 2026-11-13; Check Point Research, 2026-11-12.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2026-19868</id>
+    <title>Exploited again: SonicWall SonicOS SSLVPN (CVE-2026-19868)</title>
+    <link rel="alternate" href="https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014"/>
+    <published>2026-11-07T00:00:00Z</published>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <category term="Firewall, VPN or other appliance (SonicWall)"/>
+    <summary>Firewall, VPN or other appliance (SonicWall). SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability. SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA). CISA listed it as exploited on 2026-11-06. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: BleepingComputer, 2026-11-25; Check Point Research, 2026-11-09; BleepingComputer, 2026-11-07.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2026-102764</id>
+    <title>Exploited again: BeyondTrust Remote Support (CVE-2026-102764)</title>
+    <link rel="alternate" href="https://www.beyondtrust.com/trust-center/security-advisories/bt26-05"/>
+    <published>2026-10-16T00:00:00Z</published>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <category term="Remote support (BeyondTrust)"/>
+    <summary>Remote support (BeyondTrust). BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability. BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance. CISA listed it as exploited on 2026-10-16. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: Cyble, 2026-11-24; Rapid7, 2026-11-20; BleepingComputer, 2026-11-20; Google Threat Intelligence / Mandiant, 2026-11-19; Recorded Future Insikt Group, 2026-11-06 and 5 more.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2026-84869</id>
+    <title>Exploited again: ConnectWise ScreenConnect (CVE-2026-84869)</title>
+    <link rel="alternate" href="https://www.connectwise.com/company/trust/security-bulletins/2026-09-08-screenconnect-bulletin"/>
+    <published>2026-10-06T00:00:00Z</published>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <category term="Remote support or IT management (ConnectWise)"/>
+    <summary>Remote support or IT management (ConnectWise). ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability. ConnectWise ScreenConnect contains both an improper privilege management and missing authorization vulnerability that may allow an attacker to transfer and execute files through an active remote session without authorization or host confirmation. CISA listed it as exploited on 2026-09-11. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: Huntress, 2026-11-23; Huntress, 2026-11-18; Huntress, 2026-11-17; Huntress, 2026-11-16; Huntress, 2026-11-16 and 9 more.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchmanhq.com,2026:patch-now:CVE-2024-10441</id>
+    <title>Patch now: Synology DiskStation Manager (DSM) (CVE-2024-10441)</title>
+    <link rel="alternate" href="https://www.synology.com/zh-tw/security/advisory/Synology_SA_24_20"/>
+    <published>2026-11-18T00:00:00Z</published>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <category term="File storage (Synology)"/>
+    <summary>File storage (Synology). Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability. Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors. CISA listed it as exploited on 2026-11-18, and it is used in ransomware attacks. Install the vendor's update, or its workaround until there is one, then follow the advisory's steps to look for signs of compromise: an update closes the hole, it does not remove an attacker who got in first. If the device gets no more updates (past its end of life), take it off the internet and replace it. Reported by: BleepingComputer, 2026-11-02.</summary>
+  </entry>
+</feed>
