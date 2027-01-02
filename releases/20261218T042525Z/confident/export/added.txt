@@ -1,0 +1,4 @@
+addressproxy2.plexmex1bcd.tech
+plexmex1bcd.tech
+proxy2.plexmex1bcd.tech
+test.plexmex1bcd.tech

@@ -1,0 +1,56 @@
+# WatchmanHQ confident/domains.txt  release 20261225T042453Z
+# Validated, and either reported as malicious by 2+ independent sources, or registered by the attacker shortly before a recent report. Check against your own traffic before enforcing.
+# Registered domains. Match the domain AND all of its subdomains.
+# Valid until 2026-12-28 04:24 UTC. Do not enforce after that.
+# 48 entries. Sources for each: https://watchmanhq.com/watch/confident/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+2026pdf.com
+arcadehearth.com
+artex.lol
+asgamehub.com
+carriers-access.com
+cdn007-digitaldownloads.com
+cdnbox7258.com
+dobeqnesmot.cc
+drivewindows.com
+eil786npto9u5bq.icu
+eurotransportportal.com
+file-installer.cc
+global-route-hub.com
+hjazfioe.surf
+impdocw.com
+kyantos.com
+localaiphotoshop.com
+logistics-carriers.com
+multirbx.foo
+multirbx.pro
+multirbxaccs.icu
+multirobls.net
+neihite.cc
+nexocra.com
+omnirbx.cc
+otxsmart.com
+pakcop.org
+pakdigital.org
+partbela.com
+pcsofts.site
+pctrainerhub.com
+play-google-poznajmy.com
+playgtaonpc.com
+plexmex1bcd.tech
+rbxmulti.guru
+rbxnity.com
+rbxroblox.net
+registrations-logistic.com
+robloxmulti.pro
+robloxteammate.com
+romulti.to
+roomsranked.com
+secscience.org
+sergifdhs.com
+sfqt6.com
+snekblockdev.com
+vareltrix.com
+x132v.com

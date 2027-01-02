@@ -1,0 +1,82 @@
+# WatchmanHQ fresh/urls.txt  release 20261223T042508Z
+# Blocking domains and URLs first reported in the last 14 days, none taken down: the newest names, which free filtering resolvers have had the least time to add. Part of blocking: pilot in alert-only mode first.
+# Full URLs. Match exactly.
+# Valid until 2026-12-26 04:25 UTC. Do not enforce after that.
+# 74 entries. Sources for each: https://watchmanhq.com/watch/blocking/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+http://114.116.227.194:10000/1.txt
+http://125.34.198.147/XYFf
+http://131.162.125.176:8080/collect
+http://132.243.175.158:8008/FinalNimAgent.exe
+http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
+http://134.255.225.217:8082/get/uicaNWXeUJ/netsrv.exe
+http://144.126.149.104/access/
+http://144.91.98.162:4444/access/
+http://147.93.191.75/access/
+http://149.104.111.71/nw.exe
+http://149.104.111.71/x
+http://149.104.111.81/hit
+http://149.104.111.81/nw2.exe
+http://149.104.111.81/x/fa37eeab
+http://149.104.111.81/xt/
+http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/Administrator_svc.ps1
+http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/EfsRuntime.cs.gz?v=904f2ba6d5a4d7d1
+http://149.56.17.168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.ps1
+http://154.53.50.197:9999/access/
+http://158.94.210.26:9999/access/
+http://161.97.166.38:9009/access/
+http://167.172.148.209:80/7d7f94ffc8.ps1
+http://178.16.55.239:5555/access/
+http://180.71.194.241:4999/s
+http://180.71.194.241:5999/s
+http://182.255.88.100/install-1.bat
+http://185.196.10.48:9999/access
+http://192.255.229.92:9999/litellm-rce
+http://198.23.185.231/access/
+http://2.57.122.129:9099/inst787795.hta
+http://20.239.69.211:8001/test.html
+http://204.44.93.81/27/secured_stub.ps1?IMAGE.PNG
+http://204.44.93.81/E?etbrains.com/clion/promo/?Msclkid=82308686b1a41bde3f4bec7d2e18ce07&utm_source=bing&utm_medium=cpc&utm_campaign=apac_en_in_clion_ai_search&utm_term=a
+http://209.99.185.96/access
+http://209.99.185.96:6900/access/
+http://209.99.187.162/access
+http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
+http://38.33.137.165:30858/Wmdrb
+http://42.193.97.228/shellcode.txt
+http://45.86.68.64/1.ps1
+http://45.86.68.64/debug?m=
+http://47.105.186.146:8080/shell.txt
+http://47.112.242.70/code.txt
+http://49.234.67.167/d41d8cd98f00b204e9800998ecf8427e.html
+http://59.96.60.100:6767/f
+http://64.204.80.111/VMWare.exe
+http://8.140.31.4/a.html
+http://86.106.143.132/access/
+http://86.106.143.249/access
+http://95.217.48.213:7500/access/
+http://ddncsoso.com/access/
+http://info-sospolice-pdf.com:9991/access
+http://invoicpolice.com:2002/access
+http://ispolic.com:9999/access
+http://policeisrael.info/israel/israel-gov.exe
+http://rovider.net:9999/access/
+http://simpelpdf.com:9991/access
+https://api.vareltrix.com/api/
+https://api.zensatia.com/api/
+https://doca.gov.in/Reimbursement%20Plan.zip
+https://file-share-detail.web.app/bel.js
+https://hr.aiimsraipur.edu.in/Information%20on%20the%20deceased.tar.gz
+https://localaiphotoshop.com/files/rns.exe
+https://miriaharonowitz-droid.github.io/ind/index_he.html
+https://near-copper-alligator.myfilebase.com/ipfs/QmPkifwT7mQMdgm7Cs8ppLyMAb15XMcvVU5qfhfT8B2YUW
+https://po434.github.io/police-pdf/
+https://policeisrael.info/israel/Israel-Gov.exe
+https://policeisrael.info/israel/gov-israel.exe
+https://policeisrael.info/post
+https://simpelpdf.com/access
+https://soka-nline.com/Bin/
+https://sumsinvois.com/access
+https://td-pool-01.f1push-eino.workers.dev/pool
+https://tog.re/shuuush

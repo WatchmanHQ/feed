@@ -1,0 +1,63 @@
+# WatchmanHQ fresh list, release 20270102T042449Z. Valid until 2027-01-05 04:24 UTC; refresh daily and stop using it after that.
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+# A hosts file blocks exact names only, not their subdomains.
+0.0.0.0 40616.xyz
+0.0.0.0 artex.lol
+0.0.0.0 cargo-linke-urope.com
+0.0.0.0 cargolink-europe.com
+0.0.0.0 carriers-access.com
+0.0.0.0 cdn-apihub.org
+0.0.0.0 ceva-access.com
+0.0.0.0 cevalogistics-transport.help
+0.0.0.0 claude-protect.help
+0.0.0.0 crystal-diskinfo.net
+0.0.0.0 edge-webcache.buzz
+0.0.0.0 eurotransportportal.com
+0.0.0.0 furni-works.cc
+0.0.0.0 gps-route.com
+0.0.0.0 kopiaiagent.com
+0.0.0.0 logistics-carriers.com
+0.0.0.0 m2mf5ley1t.com
+0.0.0.0 qimor.live
+0.0.0.0 registrations-logistic.com
+0.0.0.0 sfqt6.com
+0.0.0.0 taennslieve.com
+0.0.0.0 teamsliva.com
+0.0.0.0 teamslivex.com
+0.0.0.0 tearnsliues.com
+0.0.0.0 teemsliivc.com
+0.0.0.0 teemslive.com
+0.0.0.0 teennslieves.com
+0.0.0.0 thriddata.com
+0.0.0.0 webdrift.digital
+0.0.0.0 webstatichelp.com
+0.0.0.0 whapirelay.cfd
+0.0.0.0 whbeaconloop.bond
+0.0.0.0 whboltgauge.bond
+0.0.0.0 whcablesync.cfd
+0.0.0.0 whcachesync.bond
+0.0.0.0 whflarewatch.buzz
+0.0.0.0 whsparkrelay.cfd
+0.0.0.0 whstaticnode.buzz
+0.0.0.0 whturretgrid.buzz
+0.0.0.0 app.gps-trucking.com
+0.0.0.0 edata.psmassessoria.com
+0.0.0.0 estoque.lojalumaia.store
+0.0.0.0 fl.mvfiscal.com
+0.0.0.0 form.ceva-access.com
+0.0.0.0 google.registrations-logistic.com
+0.0.0.0 google.registrations-logistics.com
+0.0.0.0 infra.grupoatpv.com
+0.0.0.0 intra.lpcontabil.com
+0.0.0.0 intranet.bupcartorios.com
+0.0.0.0 outlook.registrations-logistics.com
+0.0.0.0 playgoogle.cargolink-europe.com
+0.0.0.0 playgoogle.ceva-app.help
+0.0.0.0 playgoogle.tkw-logistics.com
+0.0.0.0 rect.edgefiscal.com
+0.0.0.0 usuario.mdfiscal.com
+0.0.0.0 web.ceva-access.com
+0.0.0.0 www.nvidbroadcast.com
+0.0.0.0 yi.amt.land

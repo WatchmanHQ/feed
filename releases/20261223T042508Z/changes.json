@@ -1,0 +1,21 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "v3.p9a.xyz"
+    },
+    {
+      "type": "domain",
+      "value": "v5.p9a.xyz"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "bduwih8.pro",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261222T200403Z",
+  "release": "20261223T042508Z"
+}

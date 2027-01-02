@@ -1,0 +1,1 @@
+https://cdn.updatedebian.Work:443/api/v0/vendor/Settings

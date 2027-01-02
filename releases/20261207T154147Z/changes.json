@@ -1,0 +1,65 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "playgtaonpc.com"
+    },
+    {
+      "type": "domain",
+      "value": "support.serevantaitalio.pro"
+    },
+    {
+      "type": "sha256",
+      "value": "0334e7fc2b81f49843bee9af383bfcfaf385c1f7dc41e7d1d6188d917a4764fc"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "ip",
+      "value": "178.16.54.129",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "199.19.95.67",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "199.19.95.68",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "31.77.229.35",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "85.11.168.45",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "91.92.240.238",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://40.124.169.27/dl.php?f=NotaFiscal...&k=nfe_valid_access_key_2026_secure",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://5.230.249.49/dl.php?f=cresol.exe&k=chave_tecl_cresol",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://5.230.249.49/dl.php?f=payed.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261206T134106Z",
+  "release": "20261207T154147Z"
+}

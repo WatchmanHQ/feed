@@ -1,0 +1,73 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "forest-pet.com"
+    },
+    {
+      "type": "domain",
+      "value": "proxy2.plexmex1bcd.tech"
+    },
+    {
+      "type": "ip",
+      "value": "103.169.206.73"
+    },
+    {
+      "type": "ip",
+      "value": "107.189.27.233"
+    },
+    {
+      "type": "ip",
+      "value": "158.173.51.187"
+    },
+    {
+      "type": "ip",
+      "value": "192.121.47.20"
+    },
+    {
+      "type": "ip",
+      "value": "213.111.150.145"
+    },
+    {
+      "type": "ip",
+      "value": "216.126.231.122"
+    },
+    {
+      "type": "ip",
+      "value": "45.153.126.223"
+    },
+    {
+      "type": "ip",
+      "value": "89.46.234.50"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "sha256",
+      "value": "40228af4d9a094f0fef2d7a303a3b6a689c4b4eba2fa9f7da5125b81d2d68ec8",
+      "why": "the digest of a container image, not of a file: it can be searched for in container logs, but no endpoint tool can match it / analyst override on 2026-12-16: suppress (the digest of the SPIRE agent image, named in an example of how it is identified; nothing says it is malicious)"
+    },
+    {
+      "type": "sha256",
+      "value": "56b74573eed6e4aafe4b50603dbe7853e0345f188c8e44a09f1098caf1f4bcdf",
+      "why": "the digest of a container image, not of a file: it can be searched for in container logs, but no endpoint tool can match it / analyst override on 2026-12-16: hunt (the digest of a malicious container image, not of a file; worth searching for in container logs, but no endpoint tool can match it)"
+    },
+    {
+      "type": "sha256",
+      "value": "5ab5b0b01097420873a3f3330f44248e34a3c2a3e8d5ee30658aeae8cb7435da",
+      "why": "the digest of a container image, not of a file: it can be searched for in container logs, but no endpoint tool can match it / analyst override on 2026-12-16: suppress (the digest of the nginx container image a research team ran its tests on; nothing says it is malicious)"
+    },
+    {
+      "type": "sha256",
+      "value": "baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211050d",
+      "why": "the digest of a container image, not of a file: it can be searched for in container logs, but no endpoint tool can match it / analyst override on 2026-12-16: suppress (the digest of the official Cowrie honeypot image a researcher used; nothing says it is malicious)"
+    },
+    {
+      "type": "sha256",
+      "value": "bd1aeee419ea36da9aa2b657288da4101887be468f020ac63d22ba6ed84a3ea5",
+      "why": "the digest of a container image, not of a file: it can be searched for in container logs, but no endpoint tool can match it / analyst override on 2026-12-16: hunt (the digest of a malicious container image, not of a file; worth searching for in container logs, but no endpoint tool can match it)"
+    }
+  ],
+  "previous_release": "20261216T042442Z",
+  "release": "20261216T062127Z"
+}

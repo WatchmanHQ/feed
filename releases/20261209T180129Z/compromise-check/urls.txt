@@ -1,0 +1,51 @@
+# WatchmanHQ compromise-check/urls.txt  release 20261209T180129Z
+# Already suspended or sinkholed, so blocking them does little. Search your DNS and proxy logs from the last 30 to 90 days for them. NEVER use this as a block list.
+# What a hit means depends on the role the report gave the entry (the role column of lookup.csv):
+# - phishing: someone opened the page and may have typed a password. Find the person behind the lookup, then sign them out everywhere, reset the password, and check sign-in methods, inbox rules, forwarding and connected apps. For a bank or payroll lure, check payees and direct-deposit details too.
+# - c2 (command and control), payload_delivery (malware download) or exfiltration (data theft): malware is probably on the device that made the lookup. Find that device and check it.
+# - listed_ioc (no role stated): it can be either. Check the device, and the account of the person who was using it.
+# Full URLs. Match exactly.
+# Valid until 2026-12-12 18:01 UTC. Do not enforce after that.
+# 39 entries. Sources for each: https://watchmanhq.com/watch/compromise-check/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+https://adastraerrans.com/44w824k
+https://adastraerrans.com/szzdfgg
+https://api.frameworkmetrics.xyz/v1/analytics
+https://api.frameworkmetrics.xyz/v1/electron
+https://api.frameworkmetrics.xyz/v1/swarm/report
+https://autheti.com/8wqhikq
+https://autheti.com/awtuyz9
+https://autheti.com/mndcedo
+https://autheti.com/msxynfc
+https://autheti.com/ndag9e6
+https://autheti.com/qdjeehg
+https://autheti.com/test
+https://autheti.com/zjb5dwm
+https://cloud.g-drive.cam/signin/v2/identifier?from=landing
+https://haoekang.com/4huotov
+https://haoekang.com/dpppdvm
+https://innovizeltd.net/89a665f9e5
+https://ircjunx.com/4b4d9175da
+https://ircjunx.com/8fe47cc01e
+https://jona-construction.com/c9osfbn
+https://jona-construction.com/h53y2a4
+https://jona-construction.com/qimyyf7
+https://jona-construction.com/t4mdeyu
+https://jona-construction.com/t8h2eiz
+https://kecifang.net/787118798b
+https://koenig-usa.com/2jih3ph
+https://koenig-usa.com/2zc4bj2
+https://koenig-usa.com/8ds6p4r
+https://koenig-usa.com/9hbtf25
+https://koenig-usa.com/m5ksfw9
+https://koenig-usa.com/thzooo3
+https://koenig-usa.com/v9bbzdg
+https://localcontex.online/AdobecloudReader/pdf_Reader_en_install.msi
+https://localcontex.online/review.signal-doc.cloud/.DocuSign/
+https://outagerestored.sbs/topics_pxyk/themelist0.html
+https://planer7.online/vnpwr6n
+https://wln.ink/i
+https://wln.ink/p
+https://wln.ink/u?id=

@@ -1,0 +1,83 @@
+# WatchmanHQ fresh/domains.txt  release 20261230T042527Z
+# Blocking domains and URLs first reported in the last 14 days, none taken down: the newest names, which free filtering resolvers have had the least time to add. Part of blocking: pilot in alert-only mode first.
+# Registered domains. Match the domain AND all of its subdomains.
+# Valid until 2027-01-02 04:25 UTC. Do not enforce after that.
+# 75 entries. Sources for each: https://watchmanhq.com/watch/blocking/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+40616.xyz
+appuser.online
+artex.lol
+auroraex.info
+cargo-linke-urope.com
+cargolink-europe.com
+carriers-access.com
+cdn-apihub.org
+cdnbox7258.com
+ceva-access.com
+cevalogistics-transport.help
+claude-protect.help
+crystal-diskinfo.net
+dobrore-eng.github.io
+edge-webcache.buzz
+eurotransportportal.com
+gps-route.com
+greenpark-lake.com
+info-sospolice-pdf.com
+info4pdf.com
+invoice4u-pdf.com
+invoicpolice.com
+invos-pdf.com
+invos-sc.com
+ispolic.com
+kopiaiagent.com
+logistics-carriers.com
+m2mf5ley1t.com
+mfadata.cc
+micronmeet.com
+miriaharonowitz-droid.github.io
+msidweb.com
+msliteonline.com
+oauthsync.link
+pdf-sos.com
+plexmex1bcd.tech
+po434.github.io
+policeisrael.info
+qimor.live
+registrations-logistic.com
+rovider.net
+sfqt6.com
+simpelpdf.com
+social-vpdf.com
+soka-nline.com
+soka-turkya.com
+sosossaos.com
+sumsinvois.com
+suport-sosim.com
+supportsimpel.com
+syncjob4080.com
+taennslieve.com
+teamsliva.com
+teamslivex.com
+tearnsliues.com
+teemsliivc.com
+teemslive.com
+teennslieves.com
+thriddata.com
+updates.onl
+usapdfa.com
+webdrift.digital
+webqr.org
+webstatichelp.com
+whapirelay.cfd
+whbeaconloop.bond
+whboltgauge.bond
+whcablesync.cfd
+whcachesync.bond
+whflarewatch.buzz
+whsparkrelay.cfd
+whstaticnode.buzz
+whturretgrid.buzz
+woerkpdf.com
+yellow-tree.online

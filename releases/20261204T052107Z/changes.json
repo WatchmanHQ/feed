@@ -1,0 +1,374 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "arrayhouse.org"
+    },
+    {
+      "type": "domain",
+      "value": "asfpk.org"
+    },
+    {
+      "type": "domain",
+      "value": "asiannetmark.org"
+    },
+    {
+      "type": "domain",
+      "value": "baykartach.com"
+    },
+    {
+      "type": "domain",
+      "value": "birdlogo.org"
+    },
+    {
+      "type": "domain",
+      "value": "boxmoto.org"
+    },
+    {
+      "type": "domain",
+      "value": "cas-edu.org"
+    },
+    {
+      "type": "domain",
+      "value": "conteck.org"
+    },
+    {
+      "type": "domain",
+      "value": "coolight.org"
+    },
+    {
+      "type": "domain",
+      "value": "futuregreenpower.org"
+    },
+    {
+      "type": "domain",
+      "value": "gcl-power.org"
+    },
+    {
+      "type": "domain",
+      "value": "gov-pksupport.org"
+    },
+    {
+      "type": "domain",
+      "value": "graypark.org"
+    },
+    {
+      "type": "domain",
+      "value": "javacare.org"
+    },
+    {
+      "type": "domain",
+      "value": "lkcert.org"
+    },
+    {
+      "type": "domain",
+      "value": "n3rcgovpk.org"
+    },
+    {
+      "type": "domain",
+      "value": "navalinfo.org"
+    },
+    {
+      "type": "domain",
+      "value": "ncciapk.org"
+    },
+    {
+      "type": "domain",
+      "value": "pakcop.org"
+    },
+    {
+      "type": "domain",
+      "value": "pakdigital.org"
+    },
+    {
+      "type": "domain",
+      "value": "pakfileserver.org"
+    },
+    {
+      "type": "domain",
+      "value": "pakonline.org"
+    },
+    {
+      "type": "domain",
+      "value": "pakpower.live"
+    },
+    {
+      "type": "domain",
+      "value": "pakpower.org"
+    },
+    {
+      "type": "domain",
+      "value": "paksecurity.org"
+    },
+    {
+      "type": "domain",
+      "value": "pkenergy.org"
+    },
+    {
+      "type": "domain",
+      "value": "pksecure.org"
+    },
+    {
+      "type": "domain",
+      "value": "psca-gop.org"
+    },
+    {
+      "type": "domain",
+      "value": "seainfoweb.org"
+    },
+    {
+      "type": "domain",
+      "value": "seat.glongtim.com"
+    },
+    {
+      "type": "domain",
+      "value": "secscience.org"
+    },
+    {
+      "type": "domain",
+      "value": "slweserver.org"
+    },
+    {
+      "type": "domain",
+      "value": "techmomentum.org"
+    },
+    {
+      "type": "domain",
+      "value": "technomod.org"
+    },
+    {
+      "type": "domain",
+      "value": "techoption.org"
+    },
+    {
+      "type": "domain",
+      "value": "top.argshipgis.com"
+    },
+    {
+      "type": "domain",
+      "value": "top.glongtim.com"
+    },
+    {
+      "type": "domain",
+      "value": "webmajic.org"
+    },
+    {
+      "type": "domain",
+      "value": "webzcraft.org"
+    },
+    {
+      "type": "ip",
+      "value": "103.168.66.36"
+    },
+    {
+      "type": "ip",
+      "value": "103.215.74.70"
+    },
+    {
+      "type": "ip",
+      "value": "103.57.248.146"
+    },
+    {
+      "type": "ip",
+      "value": "142.202.191.210"
+    },
+    {
+      "type": "ip",
+      "value": "162.216.241.163"
+    },
+    {
+      "type": "ip",
+      "value": "162.252.173.88"
+    },
+    {
+      "type": "ip",
+      "value": "176.120.22.24"
+    },
+    {
+      "type": "ip",
+      "value": "176.32.39.195"
+    },
+    {
+      "type": "ip",
+      "value": "178.83.121.208"
+    },
+    {
+      "type": "ip",
+      "value": "185.233.166.207"
+    },
+    {
+      "type": "ip",
+      "value": "193.226.78.46"
+    },
+    {
+      "type": "ip",
+      "value": "205.234.170.213"
+    },
+    {
+      "type": "ip",
+      "value": "205.234.170.30"
+    },
+    {
+      "type": "ip",
+      "value": "213.145.86.206"
+    },
+    {
+      "type": "ip",
+      "value": "38.180.38.218"
+    },
+    {
+      "type": "ip",
+      "value": "45.89.229.19"
+    },
+    {
+      "type": "ip",
+      "value": "5.252.177.229"
+    },
+    {
+      "type": "ip",
+      "value": "72.51.57.5"
+    },
+    {
+      "type": "ip",
+      "value": "74.119.193.15"
+    },
+    {
+      "type": "ip",
+      "value": "82.25.35.104"
+    },
+    {
+      "type": "ip",
+      "value": "82.29.132.122"
+    },
+    {
+      "type": "ip",
+      "value": "91.202.233.104"
+    },
+    {
+      "type": "ip",
+      "value": "91.202.4.68"
+    },
+    {
+      "type": "ip",
+      "value": "91.215.85.103"
+    },
+    {
+      "type": "ip",
+      "value": "91.215.85.22"
+    },
+    {
+      "type": "md5",
+      "value": "05f52c204d17e8e77c49307b20ed51f0"
+    },
+    {
+      "type": "md5",
+      "value": "55e7909c346b43870512988da1c3a911"
+    },
+    {
+      "type": "md5",
+      "value": "6a63d036581e091260e959f2821a7baf"
+    },
+    {
+      "type": "md5",
+      "value": "9466aa6a33ee07d0b3cb4189d439a3ca"
+    },
+    {
+      "type": "md5",
+      "value": "a73f0fa21e7f895d6182aaa0290d889e"
+    },
+    {
+      "type": "md5",
+      "value": "ced9a1d9f49704d4fbc9a3b03d8610a1"
+    },
+    {
+      "type": "md5",
+      "value": "d7078d00009d85cc42aa367635d4ddc4"
+    },
+    {
+      "type": "md5",
+      "value": "e2a4fa22e28b65aa5abcaf6ddcb10623"
+    },
+    {
+      "type": "sha256",
+      "value": "04de9ae68e03fb142d1cf94629907b8c0b86226fb02abceefe6a74cbe923d89d"
+    },
+    {
+      "type": "sha256",
+      "value": "2e96a97fe4567644496707b21e8f56dab4d73ce2c233ae468dc9e51bb6bd7225"
+    },
+    {
+      "type": "sha256",
+      "value": "5dc55f319326417ef66a69045feee207a062b4120a74877e3f4f30eaf61ae5cf"
+    },
+    {
+      "type": "sha256",
+      "value": "9e97ed6a733f9592bbd3d27af754967dd2c421b0ea4d0a17c0134e21e545f656"
+    },
+    {
+      "type": "sha256",
+      "value": "be0a57397f20f03e642357dbb33ed0455d18cd999e94f8547bc3202e3d73d3ac"
+    },
+    {
+      "type": "sha256",
+      "value": "c5ed3a22e017c2e0d2e45a46f699f4d58288231f1b99cfa0314ceccdc7a5a25b"
+    },
+    {
+      "type": "sha256",
+      "value": "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
+    },
+    {
+      "type": "url",
+      "value": "https://cas-edu.org/download/fetch/list6/33915/view/82237588-a441-4bf9-8f54-17323cda9dbc"
+    },
+    {
+      "type": "url",
+      "value": "https://pakcop.org/download/fetch/list1/22751/view/0c92310a-d9ae-4fea-8906-8b8760c9a596"
+    },
+    {
+      "type": "url",
+      "value": "https://pakonline.org/download/fetch/list1/34687/view/4a2f7cef-68b1-4f84-936c-b64d265f8e8a"
+    },
+    {
+      "type": "url",
+      "value": "https://pksecure.org/download/fetch/list1/27322/view/ddf1d0a0-8508-492b-a8d7-ab7f0cb1be86"
+    },
+    {
+      "type": "url",
+      "value": "https://pksecure.org/download/fetch/list1/28453/view/a4dbc783-1370-45c4-a986-025bd1e0a0b2"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "aptabase.fud2026.xyz",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infection"
+    },
+    {
+      "type": "domain",
+      "value": "bezpartien.online",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infection"
+    },
+    {
+      "type": "domain",
+      "value": "celestialtremor.org",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infection"
+    },
+    {
+      "type": "domain",
+      "value": "meet.element.tw",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "torvion.life",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infection"
+    },
+    {
+      "type": "md5",
+      "value": "6001829a128fe264b4403138700c11a8",
+      "why": "sources disagree: at least one describes it as a victim or legitimate service"
+    }
+  ],
+  "previous_release": "20261203T035817Z",
+  "release": "20261204T052107Z"
+}

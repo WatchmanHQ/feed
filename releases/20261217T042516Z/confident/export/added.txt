@@ -1,0 +1,3 @@
+vareltrix.com
+https://api.vareltrix.com/api/
+https://api.zensatia.com/api/

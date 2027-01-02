@@ -1,0 +1,75 @@
+# WatchmanHQ fresh/hosts.txt  release 20261220T002856Z
+# Blocking domains and URLs first reported in the last 14 days, none taken down: the newest names, which free filtering resolvers have had the least time to add. Part of blocking: pilot in alert-only mode first.
+# Exact host names. Match this name only, never its parent domain.
+# Valid until 2026-12-23 00:28 UTC. Do not enforce after that.
+# 67 entries. Sources for each: https://watchmanhq.com/watch/blocking/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+0m2bzvji3i55fbn2.info-sospolice-pdf.com
+0wg4p8cgu5wx2qlf.ddncsoso.com
+1cb1532c.doc-expired.pages.dev
+2zw690qirku0hzwi.ddncsoso.com
+36utkgvh2n7b97dz.ddncsoso.com
+74605352-1254-4eba-925c-fe58572641d6.info4pdf.com
+994u5gbdoktw1wyz.ddncsoso.com
+a34wk7wp3hpoy83z.ddncsoso.com
+addressproxy2.plexmex1bcd.tech
+ancqcl7s6wrawsqg.ddncsoso.com
+api.conexaousuario.com
+api.nvalt-manager.com
+api.websessiondiagnostic.com
+asdqwe.faoiai68.xyz
+asia.adoptionsanjose.com
+backoffice.infosuport.com
+bitrefill.com-gift-cards-busd.com
+bitreflll.com-gift-cards-ape2.com
+blog.tibetanmonasteries.com
+bt2nxyak14mccabz.infosuport.com
+c.doghodl.com
+clients.infosuport.com
+coj9utlsvz99519h.ddncsoso.com
+cyp137klsy7abz29.infosuport.com
+deutz.com
+dnz5rkgn713eapu0.infosuport.com
+file.tibetanmonasteries.com
+files.infosuport.com
+gaza.rovider.net
+gqitipysyn.xavofflence.com
+hub.infosuport.com
+i.vietnam852.com
+ic67r3pv7a4p1nel.ddncsoso.com
+kd0m2p9exh5lf0qn.ddncsoso.com
+kmkne74605352-1254-4eba-925c-fe58572641d6.info4pdf.com
+l4htgaqaz64bwrkj.ddncsoso.com
+l907x91qogseccbj.ddncsoso.com
+lightc.rovider.net
+morco.rovider.net
+nemesis-relay.coral-86-2.workers.dev
+nemesis-relay.infraestrutura-dab.workers.dev
+nztohs4ku7zin09t.infosuport.com
+p9xnnc2ncujj27bt.ddncsoso.com
+proxy2.plexmex1bcd.tech
+pt.macbookboost.pro
+pt.macosboost.pro
+pvfzfufzek.plandekl.pl
+qa.infosuport.com
+qkneeridfwul033c.ddncsoso.com
+recorde.nameresolve.online
+regiontoday.com
+relay.storonger.com
+sandbox.infosuport.com
+shop.infosuport.com
+solidladder.fearandthefarbank.surf
+support.invos-sc.com
+tc1vi5j8o515zjwz.infosuport.com
+td-pool-01.f1push-eino.workers.dev
+test.plexmex1bcd.tech
+thdferjgfq.zimageeditor.com
+uat.infosuport.com
+uj9yseik5uj3wyiq.infosuport.com
+usa.adoptionsanjose.com
+w30vmwvv67n1obua.ddncsoso.com
+www.mailgoogle.app
+xzwc121657661.ddncsoso.com
+zj5156m936jmafq6.ddncsoso.com

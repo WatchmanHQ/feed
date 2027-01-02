@@ -1,0 +1,33 @@
+{
+  "blocking_added": [
+    {
+      "type": "ip",
+      "value": "151.243.18.14"
+    },
+    {
+      "type": "ip",
+      "value": "9.247.136.111"
+    },
+    {
+      "type": "sha256",
+      "value": "704a34fb8ef86b779877a1880fec1feebb62a189e13c3abf129a3bb0a7df9bee"
+    },
+    {
+      "type": "sha256",
+      "value": "97b813c59e049e1b9b65d006260cae06d919d9d6d5891029e85140b506f299b5"
+    },
+    {
+      "type": "sha256",
+      "value": "9c3c572b20c822b0b4efc1318656696cd1cb86528596b480f745890c29870194"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "ip",
+      "value": "149.104.111.81",
+      "why": "sources disagree: at least one describes it as a victim or legitimate service"
+    }
+  ],
+  "previous_release": "20261225T042453Z",
+  "release": "20261226T042515Z"
+}

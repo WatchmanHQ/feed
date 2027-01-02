@@ -1,0 +1,416 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "app.gps-trucking.com"
+    },
+    {
+      "type": "domain",
+      "value": "cargo-linke-urope.com"
+    },
+    {
+      "type": "domain",
+      "value": "cargolink-europe.com"
+    },
+    {
+      "type": "domain",
+      "value": "carriers-access.com"
+    },
+    {
+      "type": "domain",
+      "value": "cdn-apihub.org"
+    },
+    {
+      "type": "domain",
+      "value": "ceva-access.com"
+    },
+    {
+      "type": "domain",
+      "value": "cevalogistics-transport.help"
+    },
+    {
+      "type": "domain",
+      "value": "claude-protect.help"
+    },
+    {
+      "type": "domain",
+      "value": "edge-webcache.buzz"
+    },
+    {
+      "type": "domain",
+      "value": "eurotransportportal.com"
+    },
+    {
+      "type": "domain",
+      "value": "form.ceva-access.com"
+    },
+    {
+      "type": "domain",
+      "value": "google.registrations-logistic.com"
+    },
+    {
+      "type": "domain",
+      "value": "google.registrations-logistics.com"
+    },
+    {
+      "type": "domain",
+      "value": "kilishy.qhigh.com"
+    },
+    {
+      "type": "domain",
+      "value": "logistics-carriers.com"
+    },
+    {
+      "type": "domain",
+      "value": "outlook.registrations-logistics.com"
+    },
+    {
+      "type": "domain",
+      "value": "playgoogle.cargolink-europe.com"
+    },
+    {
+      "type": "domain",
+      "value": "playgoogle.ceva-app.help"
+    },
+    {
+      "type": "domain",
+      "value": "playgoogle.tkw-logistics.com"
+    },
+    {
+      "type": "domain",
+      "value": "registrations-logistic.com"
+    },
+    {
+      "type": "domain",
+      "value": "web.ceva-access.com"
+    },
+    {
+      "type": "domain",
+      "value": "webstatichelp.com"
+    },
+    {
+      "type": "domain",
+      "value": "whapirelay.cfd"
+    },
+    {
+      "type": "domain",
+      "value": "whbeaconloop.bond"
+    },
+    {
+      "type": "domain",
+      "value": "whboltgauge.bond"
+    },
+    {
+      "type": "domain",
+      "value": "whcablesync.cfd"
+    },
+    {
+      "type": "domain",
+      "value": "whcachesync.bond"
+    },
+    {
+      "type": "domain",
+      "value": "whflarewatch.buzz"
+    },
+    {
+      "type": "domain",
+      "value": "whsparkrelay.cfd"
+    },
+    {
+      "type": "domain",
+      "value": "whstaticnode.buzz"
+    },
+    {
+      "type": "domain",
+      "value": "whturretgrid.buzz"
+    },
+    {
+      "type": "ip",
+      "value": "101.32.202.214"
+    },
+    {
+      "type": "ip",
+      "value": "101.32.207.229"
+    },
+    {
+      "type": "ip",
+      "value": "101.32.72.225"
+    },
+    {
+      "type": "ip",
+      "value": "101.32.76.2"
+    },
+    {
+      "type": "ip",
+      "value": "124.156.107.54"
+    },
+    {
+      "type": "ip",
+      "value": "129.226.120.225"
+    },
+    {
+      "type": "ip",
+      "value": "129.226.67.248"
+    },
+    {
+      "type": "ip",
+      "value": "150.109.104.46"
+    },
+    {
+      "type": "ip",
+      "value": "154.217.234.2"
+    },
+    {
+      "type": "ip",
+      "value": "172.81.132.29"
+    },
+    {
+      "type": "ip",
+      "value": "179.43.183.154"
+    },
+    {
+      "type": "ip",
+      "value": "202.39.11.213"
+    },
+    {
+      "type": "ip",
+      "value": "43.129.162.44"
+    },
+    {
+      "type": "ip",
+      "value": "43.132.115.221"
+    },
+    {
+      "type": "ip",
+      "value": "43.132.131.52"
+    },
+    {
+      "type": "ip",
+      "value": "43.132.192.10"
+    },
+    {
+      "type": "ip",
+      "value": "43.132.193.105"
+    },
+    {
+      "type": "ip",
+      "value": "43.132.198.185"
+    },
+    {
+      "type": "ip",
+      "value": "43.135.15.21"
+    },
+    {
+      "type": "ip",
+      "value": "43.135.19.148"
+    },
+    {
+      "type": "ip",
+      "value": "43.135.41.35"
+    },
+    {
+      "type": "ip",
+      "value": "43.135.87.132"
+    },
+    {
+      "type": "ip",
+      "value": "43.154.207.124"
+    },
+    {
+      "type": "ip",
+      "value": "43.159.193.195"
+    },
+    {
+      "type": "ip",
+      "value": "43.162.132.81"
+    },
+    {
+      "type": "ip",
+      "value": "43.162.133.89"
+    },
+    {
+      "type": "ip",
+      "value": "43.162.217.241"
+    },
+    {
+      "type": "ip",
+      "value": "45.86.231.59"
+    },
+    {
+      "type": "ip",
+      "value": "69.55.61.82"
+    },
+    {
+      "type": "sha256",
+      "value": "1b9ca1627746a2530c25d02623c33e61892e9adb3639d1609a3b5dcea5da8a9f"
+    },
+    {
+      "type": "sha256",
+      "value": "1fc2069022740d09f9a32f8494b7888319d16d2b99c2ad47d22094877c9f106a"
+    },
+    {
+      "type": "sha256",
+      "value": "201763442edb715590900a471ee232d0caf7e7704be352ff6800870205110414"
+    },
+    {
+      "type": "sha256",
+      "value": "22d19be14c05688b4bb1bc695798ca0e0905390acb13f4c70c0b78b7a0aa744e"
+    },
+    {
+      "type": "sha256",
+      "value": "536ef5e1bbcd0787e2fd6f02a0ae75434df35de379a81f7e55f78ad62f9e9ed4"
+    },
+    {
+      "type": "sha256",
+      "value": "5b5043febfd7f7c089e976d11d0f87a904881266bb96dd118b3d69b0e02aab52"
+    },
+    {
+      "type": "sha256",
+      "value": "61954bab16df91e7a1c940a2bdd5a5cf3c61b529a7c75a5ff21ac78f15c61a86"
+    },
+    {
+      "type": "sha256",
+      "value": "6659b671d07bd3d0df2b0a878cf81170598af9aba7254b0bd63e5a5130e5b9aa"
+    },
+    {
+      "type": "sha256",
+      "value": "8548a7c225043662698ece8397fca684f037674c6f0b1f02472769cc5b20d320"
+    },
+    {
+      "type": "sha256",
+      "value": "9167b3e6e308c8b4911953674fd25e1bacb0bd130e1ff7d445ae6c042bbd698d"
+    },
+    {
+      "type": "sha256",
+      "value": "9ecd2289aad1a8ee6cdd18e0b6b9ae84a9eac46984470d7be183c69abe933cb1"
+    },
+    {
+      "type": "sha256",
+      "value": "a8d400fce073cf570b3224f672fcbded5f9204547fe6e2b70fd2f14f5a820f04"
+    },
+    {
+      "type": "sha256",
+      "value": "acebd909a7cdc6d7de86522ba34866af2c2d45c2b99d87bec9bee9205192b002"
+    },
+    {
+      "type": "sha256",
+      "value": "da35c8ebc3ff6670b24aba1e04206a01a3ea17c6b045f8fc15f5c37cabfeef7c"
+    },
+    {
+      "type": "sha256",
+      "value": "de5bed3d863a9b1f60addd484dbea6295dbe5d376ee39def1073cb38360684b4"
+    },
+    {
+      "type": "sha256",
+      "value": "e1931b65c2701c6ef4169b80fd9657c3121db261eafcf9401fe64fb07aeec39c"
+    },
+    {
+      "type": "sha256",
+      "value": "e26e270d33543520abf4948980edbe62adf85564e512f43cc6da0808ca4e09a6"
+    },
+    {
+      "type": "sha256",
+      "value": "f86aaa903207427491c4c728049befce7f2dca88824032d42fb983eb286a5ec8"
+    },
+    {
+      "type": "url",
+      "value": "http://69.55.61.82:3456/api/v1/"
+    },
+    {
+      "type": "url",
+      "value": "https://cargo-portal-europe.com/cargo-portal.apk"
+    },
+    {
+      "type": "url",
+      "value": "https://gps-trucking.com/downloads/GPS-Trucking.zip"
+    },
+    {
+      "type": "url",
+      "value": "https://webstatichelp.com/privacy.html"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "toria.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "toria.apple03cloudstore.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "uasputnik.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "135.148.5.91",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "151.244.30.176",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "172.86.119.233",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "217.60.102.123",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "37.122.150.15",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "91.92.243.204",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://107.175.82.242:9000/wilow/psychedeliclove.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://98.142.252.140:9000/wmglb",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://slack.apple03cloudstore.com/installer.sh",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://toria.apple03cloudstore.com/e3c1a6b00bc31e14/stage2.enc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://uasputnik.com/elita.msi",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://uasputnik.com/sputnik.html",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://warpcast.asia/Toria.dmg",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261223T042508Z",
+  "release": "20261224T042513Z"
+}

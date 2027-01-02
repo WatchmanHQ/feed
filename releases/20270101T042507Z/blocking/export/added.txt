@@ -1,0 +1,8 @@
+fl.mvfiscal.com
+160.30.50.119
+176.46.158.52
+85.155.14.97
+91.92.47.16
+http://160.30.50.123/run.ps1
+http://77.239.124.139:6488/v1/bootstrap
+https://cdn.updatedebian.Work:443/api/v0/vendor/Settings

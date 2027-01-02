@@ -1,0 +1,292 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "40616.xyz"
+    },
+    {
+      "type": "domain",
+      "value": "crystal-diskinfo.net"
+    },
+    {
+      "type": "domain",
+      "value": "kopiaiagent.com"
+    },
+    {
+      "type": "domain",
+      "value": "m2mf5ley1t.com"
+    },
+    {
+      "type": "domain",
+      "value": "taennslieve.com"
+    },
+    {
+      "type": "domain",
+      "value": "teamsliva.com"
+    },
+    {
+      "type": "domain",
+      "value": "teamslivex.com"
+    },
+    {
+      "type": "domain",
+      "value": "tearnsliues.com"
+    },
+    {
+      "type": "domain",
+      "value": "teemsliivc.com"
+    },
+    {
+      "type": "domain",
+      "value": "teemslive.com"
+    },
+    {
+      "type": "domain",
+      "value": "teennslieves.com"
+    },
+    {
+      "type": "domain",
+      "value": "thriddata.com"
+    },
+    {
+      "type": "domain",
+      "value": "yi.amt.land"
+    },
+    {
+      "type": "ip",
+      "value": "103.77.192.145"
+    },
+    {
+      "type": "ip",
+      "value": "163.5.254.207"
+    },
+    {
+      "type": "ip",
+      "value": "175.45.177.251"
+    },
+    {
+      "type": "ip",
+      "value": "213.218.161.200"
+    },
+    {
+      "type": "ip",
+      "value": "62.171.140.208"
+    },
+    {
+      "type": "ip",
+      "value": "69.8.133.250"
+    },
+    {
+      "type": "ip",
+      "value": "83.136.210.229"
+    },
+    {
+      "type": "sha256",
+      "value": "174c1065b52e870ae00bfcde4b30ccdd475da0800d54b1662e3b1dfa06b18230"
+    },
+    {
+      "type": "sha256",
+      "value": "1a287a7f08f184429e4b34834da50e8b8c6e21b680f417af520c9ffe19f71eac"
+    },
+    {
+      "type": "sha256",
+      "value": "26955ef5b97d2c3d5387dc692bf07a5e10117e85b96159b5ef102ab16f6e14d2"
+    },
+    {
+      "type": "sha256",
+      "value": "415955f5243168e87dd6c8b370b68b1ad874e506867a7f613fb080b4325b00c4"
+    },
+    {
+      "type": "sha256",
+      "value": "4491af3af73e33d98da93c26c438ed8f28cc4635a8b41d5ede5e415a8be43c7f"
+    },
+    {
+      "type": "sha256",
+      "value": "48b6daac51377e020e2342583ff69577314d0c5e12079cc7ad1353fa3879762f"
+    },
+    {
+      "type": "sha256",
+      "value": "530a49321712c3d94ebec914c077f52815c81a5f2aaa127d2d0b5b213db3f927"
+    },
+    {
+      "type": "sha256",
+      "value": "6d962885ba35313dc82a428cfe8f4a4bd704795b7c0864334a37c098f22f66f0"
+    },
+    {
+      "type": "sha256",
+      "value": "8eecfde0514d6750e74c4866d9defd648d5c68d878f2b9ebe004ce78792eeaa3"
+    },
+    {
+      "type": "sha256",
+      "value": "a6719d57611e189cc0f74a08337923534b0bda0f5be8694ab8bfbc58430b2958"
+    },
+    {
+      "type": "sha256",
+      "value": "c59e673c2960bdaa3f48d9ed4c9111503bfd53906e0883cf026596fce75832c7"
+    },
+    {
+      "type": "sha256",
+      "value": "f0b332ed4ff4f4dde04cf7463b6aba23d8cd3198bd763a627c5c196c2d775760"
+    },
+    {
+      "type": "url",
+      "value": "https://kopiaiagent.com/install-siew-dai.sh"
+    },
+    {
+      "type": "url",
+      "value": "https://kopiaiagent.com/kp/v1/provision"
+    },
+    {
+      "type": "url",
+      "value": "https://pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev/update.bin"
+    },
+    {
+      "type": "url",
+      "value": "https://teamsliva.com/developer/sdk/fix/2/version/qW9OzDuEb"
+    },
+    {
+      "type": "url",
+      "value": "https://teamslivex.com/developer/sdk/fix/2/version/BWRHO8CUm"
+    },
+    {
+      "type": "url",
+      "value": "https://teemsliivc.com/developer/sdk/fix/2/version/XMJAPv9zU"
+    },
+    {
+      "type": "url",
+      "value": "https://teemsliivc.com/developer/sdk/fix/2/version/s0xdRFLQR"
+    },
+    {
+      "type": "url",
+      "value": "https://teemslive.com/developer/sdk/fix/2/version/wT4xADCxr"
+    },
+    {
+      "type": "url",
+      "value": "https://thriddata.com/upload"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "adsaw.cfd",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "adswre.cfd",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "asgamehub.com",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "bpdaersa.click",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "byveo.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "cyrna.top",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "divekickspolic.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "drasw.club",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "drivewindows.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "etia.ca",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "gliderrompercycl.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "groy.cc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "guach.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "itechx.tel",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "linogomes-pt.cc",
+      "why": "reported as phishing; passed every safety check / held back by validation (REVIEW): registration data unavailable: HTTP 404"
+    },
+    {
+      "type": "domain",
+      "value": "matjk.click",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "muvb.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "omnirbx.cc",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "qumel.link",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "ruten.observer",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "secure-dns-hub.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "stuseamandesilt.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "trews.cfd",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://chat.ririmochii.workers.dev/core.js",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261228T042516Z",
+  "release": "20261229T042540Z"
+}

@@ -1,0 +1,33 @@
+# WatchmanHQ fresh/hosts.txt  release 20261216T042442Z
+# Blocking domains and URLs first reported in the last 14 days, none taken down: the newest names, which free filtering resolvers have had the least time to add. Part of blocking: pilot in alert-only mode first.
+# Exact host names. Match this name only, never its parent domain.
+# Valid until 2026-12-19 04:24 UTC. Do not enforce after that.
+# 25 entries. Sources for each: https://watchmanhq.com/watch/blocking/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+1cb1532c.doc-expired.pages.dev
+api.conexaousuario.com
+api.nvalt-manager.com
+api.websessiondiagnostic.com
+asdqwe.faoiai68.xyz
+asia.adoptionsanjose.com
+bitrefill.com-gift-cards-busd.com
+bitreflll.com-gift-cards-ape2.com
+blog.tibetanmonasteries.com
+c.doghodl.com
+cas-edu.org
+conteck.org
+file.tibetanmonasteries.com
+i.vietnam852.com
+pt.macbookboost.pro
+pt.macosboost.pro
+recorde.nameresolve.online
+regiontoday.com
+seat.glongtim.com
+support.serevantaitalio.pro
+td-pool-01.f1push-eino.workers.dev
+top.argshipgis.com
+top.glongtim.com
+usa.adoptionsanjose.com
+www.mailgoogle.app

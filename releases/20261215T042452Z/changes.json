@@ -1,0 +1,256 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "1cb1532c.doc-expired.pages.dev"
+    },
+    {
+      "type": "domain",
+      "value": "api.conexaousuario.com"
+    },
+    {
+      "type": "domain",
+      "value": "api.websessiondiagnostic.com"
+    },
+    {
+      "type": "domain",
+      "value": "autodiagnosticopj.com"
+    },
+    {
+      "type": "domain",
+      "value": "chavejdiagnosticoib.com"
+    },
+    {
+      "type": "domain",
+      "value": "conexaousuario.com"
+    },
+    {
+      "type": "domain",
+      "value": "play-google-poznajmy.com"
+    },
+    {
+      "type": "domain",
+      "value": "websessiondiagnostic.com"
+    },
+    {
+      "type": "domain",
+      "value": "wpopupmakerr.com"
+    },
+    {
+      "type": "sha256",
+      "value": "030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51"
+    },
+    {
+      "type": "sha256",
+      "value": "2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606"
+    },
+    {
+      "type": "sha256",
+      "value": "32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3"
+    },
+    {
+      "type": "sha256",
+      "value": "3fb63f17bf5581f478b90588c2d01823a6b1e104dda4c5fa3c82340a587e68f3"
+    },
+    {
+      "type": "sha256",
+      "value": "6d94b8138879d272de99a57028c1792f8ab1703327b84684926d4db9a609fe1e"
+    },
+    {
+      "type": "sha256",
+      "value": "7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905"
+    },
+    {
+      "type": "sha256",
+      "value": "847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf"
+    },
+    {
+      "type": "url",
+      "value": "https://file-share-detail.web.app/bel.js"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "11168833.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "11170011.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "1862.cc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "312zym001.cc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "843470.cc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "am125.cc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "appcasino.online",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "asg78.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "cache-cdn.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "canada-post11.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "dollycasino.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "dragobet.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "encryptedfolder.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "gta6mainserver.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "gta6mainweb.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "immersive.cfd",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "js.cache-mcp.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "mcp-source.online",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "pkenergy.org",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "puqxr.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "realz.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "storebet77.support",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "summer138.fit",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "thenextplanet.cfd",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "vip311.cc",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "web12api.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "zenplay77-x.space",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "zzyud.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://encryptedfolder.com/mndcedo",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://immersive.cfd/43ybyz3",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://immersive.cfd/pxy5ryq",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://immersive.cfd/susoojn",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://thenextplanet.cfd/bxsodey",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://thenextplanet.cfd/jofc657",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://thenextplanet.cfd/tjws69v",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "url",
+      "value": "https://thenextplanet.cfd/wgbqkdc",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    }
+  ],
+  "previous_release": "20261214T042433Z",
+  "release": "20261215T042452Z"
+}

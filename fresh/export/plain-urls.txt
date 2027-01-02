@@ -1,0 +1,15 @@
+http://131.162.125.176:8080/collect
+http://69.55.61.82:3456/api/v1/
+https://cargo-portal-europe.com/cargo-portal.apk
+https://gps-trucking.com/downloads/GPS-Trucking.zip
+https://kopiaiagent.com/install-siew-dai.sh
+https://kopiaiagent.com/kp/v1/provision
+https://pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev/update.bin
+https://teamsliva.com/developer/sdk/fix/2/version/qW9OzDuEb
+https://teamslivex.com/developer/sdk/fix/2/version/BWRHO8CUm
+https://teemsliivc.com/developer/sdk/fix/2/version/XMJAPv9zU
+https://teemsliivc.com/developer/sdk/fix/2/version/s0xdRFLQR
+https://teemslive.com/developer/sdk/fix/2/version/wT4xADCxr
+https://thriddata.com/upload
+https://webstatichelp.com/privacy.html
+https://www.nvidbroadcast.com/nvidia_broadcast_4.05.12.zip

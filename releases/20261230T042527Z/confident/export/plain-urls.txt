@@ -1,0 +1,11 @@
+http://132.243.175.158:8008/FinalNimAgent.exe
+http://180.71.194.241:4999/s
+http://182.255.88.100/install-1.bat
+http://91.108.240.156:3000/app.js
+https://api.rorun.org/v1/session
+https://api.vareltrix.com/api/
+https://api.zensatia.com/api/
+https://cargo-portal-europe.com/cargo-portal.apk
+https://horizonlauncher.net/install.ps1
+https://localaiphotoshop.com/files/rns.exe
+https://pakcop.org/download/fetch/list1/22751/view/0c92310a-d9ae-4fea-8906-8b8760c9a596

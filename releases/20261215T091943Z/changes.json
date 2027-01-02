@@ -1,0 +1,76 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "conexaoprotocolo.com"
+    },
+    {
+      "type": "domain",
+      "value": "global-route-hub.com"
+    },
+    {
+      "type": "domain",
+      "value": "kyantos.com"
+    },
+    {
+      "type": "domain",
+      "value": "nexocra.com"
+    },
+    {
+      "type": "domain",
+      "value": "partbela.com"
+    },
+    {
+      "type": "domain",
+      "value": "portalsessiondiagnostic.com"
+    },
+    {
+      "type": "domain",
+      "value": "sessionstateanalyzer.com"
+    },
+    {
+      "type": "domain",
+      "value": "usuariodeacesso.com"
+    },
+    {
+      "type": "ip",
+      "value": "137.220.155.23"
+    },
+    {
+      "type": "ip",
+      "value": "82.23.246.75"
+    },
+    {
+      "type": "md5",
+      "value": "bae3b3b21b3bc5d97d8ec37e2d897379"
+    },
+    {
+      "type": "md5",
+      "value": "c49e92f2c497df4d60e9c20077a0124a"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "aiimsraipur.edu.in",
+      "why": "analyst override on 2026-12-15: hunt (a hospital's own website that an attacker broke into to host a file; worth hunting for, but blocking it would block the hospital)"
+    },
+    {
+      "type": "domain",
+      "value": "cdn.jazenetworks.com",
+      "why": "analyst override on 2026-12-15: hunt (a legitimate company's file server that an attacker broke into to host a file; worth hunting for, but blocking it would block the company's own files)"
+    },
+    {
+      "type": "domain",
+      "value": "kvision.ai",
+      "why": "analyst override on 2026-12-15: hunt (a camera software maker's own website, named in the report only as a possible source of the malware)"
+    },
+    {
+      "type": "domain",
+      "value": "vizagcitypolice.gov.in",
+      "why": "analyst override on 2026-12-15: hunt (a city police website that an attacker broke into to host a file; worth hunting for, but blocking it would block the police site)"
+    }
+  ],
+  "previous_release": "20261215T042452Z",
+  "release": "20261215T091943Z"
+}

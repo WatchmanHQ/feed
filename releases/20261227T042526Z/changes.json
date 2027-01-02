@@ -1,0 +1,37 @@
+{
+  "blocking_added": [],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "blessedongrace.duckdns.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "damaix9k.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "kilishy.qhigh.com",
+      "why": "popular site (qhigh.com is ranked #98869); often a victim, lure or abused service"
+    },
+    {
+      "type": "url",
+      "value": "http://172.245.209.133/70/Img_201031.Png",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://172.245.209.133/70/Weprovideforbesthingstocomebackgoodthings.Hta",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://muddy-sound-e0cd.Nodetectonn.Workers.Dev/HIsPq",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261226T042515Z",
+  "release": "20261227T042526Z"
+}

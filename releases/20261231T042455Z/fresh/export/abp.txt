@@ -1,0 +1,67 @@
+! WatchmanHQ fresh list, release 20261231T042455Z. Valid until 2027-01-03 04:24 UTC; refresh daily and stop using it after that.
+! Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+! Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+! Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+! ||name^ blocks the name and every name below it.
+||40616.xyz^
+||artex.lol^
+||auroraex.info^
+||cargo-linke-urope.com^
+||cargolink-europe.com^
+||carriers-access.com^
+||cdn-apihub.org^
+||cdnbox7258.com^
+||ceva-access.com^
+||cevalogistics-transport.help^
+||claude-protect.help^
+||crystal-diskinfo.net^
+||edge-webcache.buzz^
+||eurotransportportal.com^
+||gps-route.com^
+||kopiaiagent.com^
+||logistics-carriers.com^
+||m2mf5ley1t.com^
+||plexmex1bcd.tech^
+||qimor.live^
+||registrations-logistic.com^
+||sfqt6.com^
+||syncjob4080.com^
+||taennslieve.com^
+||teamsliva.com^
+||teamslivex.com^
+||tearnsliues.com^
+||teemsliivc.com^
+||teemslive.com^
+||teennslieves.com^
+||thriddata.com^
+||webdrift.digital^
+||webstatichelp.com^
+||whapirelay.cfd^
+||whbeaconloop.bond^
+||whboltgauge.bond^
+||whcablesync.cfd^
+||whcachesync.bond^
+||whflarewatch.buzz^
+||whsparkrelay.cfd^
+||whstaticnode.buzz^
+||whturretgrid.buzz^
+||addressproxy2.plexmex1bcd.tech^
+||app.gps-trucking.com^
+||edata.psmassessoria.com^
+||estoque.lojalumaia.store^
+||form.ceva-access.com^
+||google.registrations-logistic.com^
+||google.registrations-logistics.com^
+||infra.grupoatpv.com^
+||ingest.zki.lol^
+||intra.lpcontabil.com^
+||intranet.bupcartorios.com^
+||outlook.registrations-logistics.com^
+||playgoogle.cargolink-europe.com^
+||playgoogle.ceva-app.help^
+||playgoogle.tkw-logistics.com^
+||rect.edgefiscal.com^
+||test.plexmex1bcd.tech^
+||usuario.mdfiscal.com^
+||web.ceva-access.com^
+||yi.amt.land^

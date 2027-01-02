@@ -1,0 +1,113 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "furni-works.cc"
+    },
+    {
+      "type": "domain",
+      "value": "www.nvidbroadcast.com"
+    },
+    {
+      "type": "sha256",
+      "value": "134c5c2a557ca9a59377b9a64fe2e74a41d9a60ae6168c75a92c64a2e5b5d6e9"
+    },
+    {
+      "type": "sha256",
+      "value": "aa48bbdf71e194322d220bc6631964c2278a9c345785d9687a2ae59bdbe31642"
+    },
+    {
+      "type": "url",
+      "value": "https://www.nvidbroadcast.com/nvidia_broadcast_4.05.12.zip"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "icedhatch.top",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "icedout.top",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "office0365login.2waky.com",
+      "why": "popular site (2waky.com is ranked #99615); often a victim, lure or abused service"
+    },
+    {
+      "type": "domain",
+      "value": "rbxswitch.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "ip",
+      "value": "103.114.43.81",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "103.139.48.154",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "109.107.168.187",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "154.12.32.118",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "179.43.171.202",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "185.136.15.2",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "2.57.122.207",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "213.199.49.235",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "45.142.143.218",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "45.148.10.183",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "5.104.72.73",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "80.82.65.22",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "93.190.247.190",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20270101T042507Z",
+  "release": "20270102T042449Z"
+}

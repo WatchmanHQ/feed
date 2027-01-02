@@ -1,0 +1,65 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "fl.mvfiscal.com"
+    },
+    {
+      "type": "ip",
+      "value": "160.30.50.119"
+    },
+    {
+      "type": "ip",
+      "value": "176.46.158.52"
+    },
+    {
+      "type": "ip",
+      "value": "85.155.14.97"
+    },
+    {
+      "type": "ip",
+      "value": "91.92.47.16"
+    },
+    {
+      "type": "url",
+      "value": "http://160.30.50.123/run.ps1"
+    },
+    {
+      "type": "url",
+      "value": "http://77.239.124.139:6488/v1/bootstrap"
+    },
+    {
+      "type": "url",
+      "value": "https://cdn.updatedebian.Work:443/api/v0/vendor/Settings"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "ip",
+      "value": "149.104.83.63",
+      "why": "sources disagree: at least one describes it as a victim or legitimate service"
+    },
+    {
+      "type": "ip",
+      "value": "2.26.80.51",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "45.249.89.172",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "78.47.123.137",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "85.202.161.25",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261231T042455Z",
+  "release": "20270101T042507Z"
+}

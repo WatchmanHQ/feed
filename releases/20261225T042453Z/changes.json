@@ -1,0 +1,95 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "gps-route.com"
+    },
+    {
+      "type": "domain",
+      "value": "sfqt6.com"
+    },
+    {
+      "type": "ip",
+      "value": "151.247.210.210"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "defaultsync.cloud",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "node-f1ey.vercel.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "roblocl.pro",
+      "why": "reported as exfiltration; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "romulti.app",
+      "why": "reported as payload delivery; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device"
+    },
+    {
+      "type": "domain",
+      "value": "router-wdoi.vercel.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "rpc-gbz5.vercel.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "soyyoo-cwpc5n0e.vercel.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "urospinxmas.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "whyavc-qwmv6stx.vercel.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "150.242.254.199",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "159.198.36.115",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "185.205.187.109",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "204.194.54.240",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "206.123.152.217",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "38.253.224.12",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261224T042513Z",
+  "release": "20261225T042453Z"
+}

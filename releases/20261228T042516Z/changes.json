@@ -1,0 +1,25 @@
+{
+  "blocking_added": [
+    {
+      "type": "md5",
+      "value": "3664caec0585ca3ea0936a2bc93f01b3"
+    },
+    {
+      "type": "md5",
+      "value": "6b7a90db0a98c47fb49d45b80e863b19"
+    },
+    {
+      "type": "md5",
+      "value": "fb03008fc744e40d9c829387e7eca099"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "corp.tripswithengine.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261227T042526Z",
+  "release": "20261228T042516Z"
+}

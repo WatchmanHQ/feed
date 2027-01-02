@@ -1,0 +1,67 @@
+{
+  "blocking_added": [
+    {
+      "type": "ip",
+      "value": "38.107.226.234"
+    },
+    {
+      "type": "ip",
+      "value": "38.143.66.60"
+    },
+    {
+      "type": "ip",
+      "value": "38.91.106.108"
+    },
+    {
+      "type": "ip",
+      "value": "51.146.240.30"
+    },
+    {
+      "type": "ip",
+      "value": "67.220.73.34"
+    },
+    {
+      "type": "ip",
+      "value": "68.164.5.119"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "cleggs.my03.com",
+      "why": "popular site (my03.com is ranked #99860); often a victim, lure or abused service"
+    },
+    {
+      "type": "domain",
+      "value": "thecovnresation.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "throughoutes.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "wavel.apple03cloudstore.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "31.42.184.213",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://americanprgoress.top/chrome_cleanup.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://y32me8.com/Wavel.dmg",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261220T042520Z",
+  "release": "20261221T042530Z"
+}

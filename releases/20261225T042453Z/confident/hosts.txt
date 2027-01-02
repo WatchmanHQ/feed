@@ -1,0 +1,34 @@
+# WatchmanHQ confident/hosts.txt  release 20261225T042453Z
+# Validated, and either reported as malicious by 2+ independent sources, or registered by the attacker shortly before a recent report. Check against your own traffic before enforcing.
+# Exact host names. Match this name only, never its parent domain.
+# Valid until 2026-12-28 04:24 UTC. Do not enforce after that.
+# 26 entries. Sources for each: https://watchmanhq.com/watch/confident/
+# Published by WatchmanHQ (https://watchmanhq.com). Free, best effort, provided as is, with no warranty of any kind.
+# Check every entry against your own traffic before you block it. Terms: https://watchmanhq.com/terms/
+# Wrong entry? https://watchmanhq.com/false-positives/ . License: CC BY 4.0; credit WatchmanHQ when you share it.
+addressproxy2.plexmex1bcd.tech
+api.nvalt-manager.com
+bitrefill.com-gift-cards-busd.com
+bitreflll.com-gift-cards-ape2.com
+blog.tibetanmonasteries.com
+content.document-hub.top
+federation.aegeneair.com
+file.tibetanmonasteries.com
+google.registrations-logistic.com
+google.registrations-logistics.com
+nl-backend.cnpcyprus.net
+nl-backend.gatewaynet.site
+ns.mo7sen.dev
+outlook.registrations-logistics.com
+proxy2.plexmex1bcd.tech
+recorde.nameresolve.online
+remote.medochomie.com
+sc.payproofkit.com
+scontent.storys.top
+static.docs-helper.top
+support.serevantaitalio.pro
+svc.workplace-local.com
+td-pool-01.f1push-eino.workers.dev
+test.plexmex1bcd.tech
+www.litellm.dev
+www.mailgoogle.app

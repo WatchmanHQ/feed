@@ -1,0 +1,199 @@
+{
+  "blocking_added": [
+    {
+      "type": "ip",
+      "value": "131.162.125.176"
+    },
+    {
+      "type": "sha256",
+      "value": "0211c040edcbe0bfcc4b021e1a6304c359e46540e2a1ca53e6a30f6e3ed2d52a"
+    },
+    {
+      "type": "sha256",
+      "value": "4a15afd2e627763b22d9ccba980d8a48a32ed7169dad4df7148dab0f1e5b8bef"
+    },
+    {
+      "type": "url",
+      "value": "http://131.162.125.176:8080/collect"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "aauctioneer.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "awakeserver.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "bementlaw.ncclouds.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "bnbnhura.top",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "cdn.dlmafi.top",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "definatelynoone.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "faceorkut.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "gmeltd.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "infososo.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "infosuport.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "jamvybez.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "lalibation.ncclouds.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "mail.sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "mx.sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "nationalpaversystem.ncclouds.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "ncclouds.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "nuoda.vip",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "parsleymedia.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "smtp.sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "szwhtl.com",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "domain",
+      "value": "thebangbros.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "tvtap-hd.app",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "tvtap-liveapp.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "whapido.com",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "windefender.net",
+      "why": "reported as listed ioc; passed every safety check / narrowed to this exact name: it existed long before the report, so it is probably a compromised site, not an attacker's own domain / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "wpopupmakerr.com",
+      "why": "reported as phishing; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests someone opened the phishing page and may have typed a password, so check that person's account, not only the device"
+    },
+    {
+      "type": "domain",
+      "value": "www.mx.sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "www.smtp.sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "domain",
+      "value": "www.sunmoon.website",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): listed without a stated role, but it has a long legitimate-looking history"
+    },
+    {
+      "type": "ip",
+      "value": "65.20.71.131",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "66.245.219.252",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://szwhtl.com/7cf187d1b3",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "url",
+      "value": "https://szwhtl.com/8545360594",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infected device or a person who opened a phishing page (the report gives it no role), so check the device and that person's account"
+    },
+    {
+      "type": "url",
+      "value": "https://tvtap-liveapp.com/dl.php",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261222T042508Z",
+  "release": "20261222T200403Z"
+}

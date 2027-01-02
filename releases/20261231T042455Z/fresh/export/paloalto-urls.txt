@@ -1,0 +1,16 @@
+131.162.125.176:8080/collect
+192.255.229.92:9999/litellm-rce
+45.86.68.64/debug?m=
+69.55.61.82:3456/api/v1/
+cargo-portal-europe.com/cargo-portal.apk
+gps-trucking.com/downloads/GPS-Trucking.zip
+kopiaiagent.com/install-siew-dai.sh
+kopiaiagent.com/kp/v1/provision
+pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev/update.bin
+teamsliva.com/developer/sdk/fix/2/version/qW9OzDuEb
+teamslivex.com/developer/sdk/fix/2/version/BWRHO8CUm
+teemsliivc.com/developer/sdk/fix/2/version/XMJAPv9zU
+teemsliivc.com/developer/sdk/fix/2/version/s0xdRFLQR
+teemslive.com/developer/sdk/fix/2/version/wT4xADCxr
+thriddata.com/upload
+webstatichelp.com/privacy.html

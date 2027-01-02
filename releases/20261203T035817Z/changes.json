@@ -1,0 +1,777 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "asgamehub.com"
+    },
+    {
+      "type": "domain",
+      "value": "c1a2.top"
+    },
+    {
+      "type": "domain",
+      "value": "cloudfronts.top"
+    },
+    {
+      "type": "domain",
+      "value": "cyberleakgta6.net"
+    },
+    {
+      "type": "domain",
+      "value": "dordola.com"
+    },
+    {
+      "type": "domain",
+      "value": "gta6cloudplay.com"
+    },
+    {
+      "type": "domain",
+      "value": "horizonlauncher.net"
+    },
+    {
+      "type": "domain",
+      "value": "internet-money.xyz"
+    },
+    {
+      "type": "domain",
+      "value": "mail.c1a2.top"
+    },
+    {
+      "type": "domain",
+      "value": "pctrainerhub.com"
+    },
+    {
+      "type": "domain",
+      "value": "pctrainershub.com"
+    },
+    {
+      "type": "domain",
+      "value": "snekblockdev.com"
+    },
+    {
+      "type": "domain",
+      "value": "your-c2.com"
+    },
+    {
+      "type": "domain",
+      "value": "zmodrelay.com"
+    },
+    {
+      "type": "ip",
+      "value": "103.114.43.81"
+    },
+    {
+      "type": "ip",
+      "value": "103.139.48.154"
+    },
+    {
+      "type": "ip",
+      "value": "109.107.168.187"
+    },
+    {
+      "type": "ip",
+      "value": "154.12.32.118"
+    },
+    {
+      "type": "ip",
+      "value": "185.136.15.2"
+    },
+    {
+      "type": "ip",
+      "value": "2.26.80.51"
+    },
+    {
+      "type": "ip",
+      "value": "2.57.122.207"
+    },
+    {
+      "type": "ip",
+      "value": "213.193.244.0"
+    },
+    {
+      "type": "ip",
+      "value": "213.199.49.235"
+    },
+    {
+      "type": "ip",
+      "value": "45.142.143.218"
+    },
+    {
+      "type": "ip",
+      "value": "45.148.10.183"
+    },
+    {
+      "type": "ip",
+      "value": "45.249.89.172"
+    },
+    {
+      "type": "ip",
+      "value": "5.104.72.73"
+    },
+    {
+      "type": "ip",
+      "value": "78.47.123.137"
+    },
+    {
+      "type": "ip",
+      "value": "80.82.65.22"
+    },
+    {
+      "type": "ip",
+      "value": "85.202.161.25"
+    },
+    {
+      "type": "ip",
+      "value": "93.190.247.190"
+    },
+    {
+      "type": "md5",
+      "value": "1734921cbeac097f652d25fe962707ce"
+    },
+    {
+      "type": "md5",
+      "value": "26e30e313778506d5cad9feffeafd60d"
+    },
+    {
+      "type": "md5",
+      "value": "46e6d7b5ed6f14b6d8d4de59d449e8d6"
+    },
+    {
+      "type": "md5",
+      "value": "660e82db8e57f5065b916f77739f1e9d"
+    },
+    {
+      "type": "md5",
+      "value": "85422cb1686f9ae03028a6dbebfded24"
+    },
+    {
+      "type": "md5",
+      "value": "bec6caa208da998f4f9a9b24643ff6c4"
+    },
+    {
+      "type": "md5",
+      "value": "fcf6d977e6ea159fe471a5c56d2d3eb2"
+    },
+    {
+      "type": "sha1",
+      "value": "045b7e49c67015809c18db5bb0d61e9770659d45"
+    },
+    {
+      "type": "sha1",
+      "value": "098fe09c690762a98b581b84e39d30afa556c108"
+    },
+    {
+      "type": "sha1",
+      "value": "0a81525d4a8321ad5f4d80a3a5d09cc87bb1526e"
+    },
+    {
+      "type": "sha1",
+      "value": "0ede7ff7867dc77eaaa5cf68ec8baa390294448f"
+    },
+    {
+      "type": "sha1",
+      "value": "2bad500c3438131643fdb0ceb6cd406d73d0978d"
+    },
+    {
+      "type": "sha1",
+      "value": "2e26a72c6c572dd6d58a35ab634e7e270eecf177"
+    },
+    {
+      "type": "sha1",
+      "value": "443fc46f1f758fdee5dc4e3d7e7a1767117a7b45"
+    },
+    {
+      "type": "sha1",
+      "value": "45a27f89545a0740b59e41562363d83c6dfab91c"
+    },
+    {
+      "type": "sha1",
+      "value": "4afd8db773aa6c295f1310fa25fe2dac278e6904"
+    },
+    {
+      "type": "sha1",
+      "value": "5035cf1ef0cccdf5aa594b32614e886b4635711b"
+    },
+    {
+      "type": "sha1",
+      "value": "5489e8bde575a7fb5d256de4c26fc66c661df92a"
+    },
+    {
+      "type": "sha1",
+      "value": "581c8996ee7b5c62b2777e8b58143b1f6b64dcc0"
+    },
+    {
+      "type": "sha1",
+      "value": "6a1b2db43706f71a24b055765ab11bdf2a2f6e21"
+    },
+    {
+      "type": "sha1",
+      "value": "6bbd81bc453eecbb5eafa8b40ba9fcbbe6b6e982"
+    },
+    {
+      "type": "sha1",
+      "value": "76e2bb54442a39ae1f290c388ccf870091e54bd9"
+    },
+    {
+      "type": "sha1",
+      "value": "80024bfe41e3094e00e2f4063b4d8152588d9e4e"
+    },
+    {
+      "type": "sha1",
+      "value": "80e541e9abb3f7b255586664fb75c3b476707fd9"
+    },
+    {
+      "type": "sha1",
+      "value": "8354271f3b91ce40f456cfb1fdbd032edcfd4986"
+    },
+    {
+      "type": "sha1",
+      "value": "83a12f37ac579b8dd2ea8a520e7d8ac0279df4ea"
+    },
+    {
+      "type": "sha1",
+      "value": "8b17381f796bb53e3d197f27244508f0106ff342"
+    },
+    {
+      "type": "sha1",
+      "value": "9024254dbd74c3204366933afb9372dc339370be"
+    },
+    {
+      "type": "sha1",
+      "value": "92718cc355dcd9987b2d8002a7e8d4d235e4ee60"
+    },
+    {
+      "type": "sha1",
+      "value": "9b745bfe57fff4fb5f3840825283a6ca07b15382"
+    },
+    {
+      "type": "sha1",
+      "value": "9dc3abbe1782a57f51986dcf34925981447cd067"
+    },
+    {
+      "type": "sha1",
+      "value": "9de8c90bc1061ba9a1342b9c9a3cbdc352d14443"
+    },
+    {
+      "type": "sha1",
+      "value": "9fbfe9384a17dd7ff80629f3a9226c7c50fd2c83"
+    },
+    {
+      "type": "sha1",
+      "value": "af3005596319391f1b3f6d222f7bcd71d726345a"
+    },
+    {
+      "type": "sha1",
+      "value": "c9d75b4211318a3b50ed0cc1eb16cd9cfd2d728e"
+    },
+    {
+      "type": "sha1",
+      "value": "cf5c93083fe7b3168a9f4e2a171c6ae298822f2f"
+    },
+    {
+      "type": "sha1",
+      "value": "d4608f92d27b10adebe78730ab13c5e0e1619514"
+    },
+    {
+      "type": "sha1",
+      "value": "d71499b4c746d26c57e0c4235d7a6fa448b41b6f"
+    },
+    {
+      "type": "sha1",
+      "value": "dd29a6afc7fe065927d29571f24550bb939e877b"
+    },
+    {
+      "type": "sha1",
+      "value": "ddffc01fd55a2139e3cf9820625f82d4070e586f"
+    },
+    {
+      "type": "sha1",
+      "value": "de05582781ca129d1a9a0be9abedd02e026ada4b"
+    },
+    {
+      "type": "sha1",
+      "value": "e525643c63090ebb1b25bfc63fb6e442287cee38"
+    },
+    {
+      "type": "sha1",
+      "value": "e7a575d40b53df1d522a14b6e1987e475d346d7b"
+    },
+    {
+      "type": "sha1",
+      "value": "f20e7ad76c5998b24940a81c09409107a4282620"
+    },
+    {
+      "type": "sha256",
+      "value": "027bd86d3c68c96dd2025068250229eb74579e75ad53c7891d0f6b1951d33963"
+    },
+    {
+      "type": "sha256",
+      "value": "1bbf063b29084d4f3f9eff487e766a73a0eb3b16f2e12aa7f3a6d8109541a5a0"
+    },
+    {
+      "type": "sha256",
+      "value": "28f9725fc6a701fc5d3e06c5687c2a842e0cdf79b9b2780fb5a804fc006410e8"
+    },
+    {
+      "type": "sha256",
+      "value": "33f1649976ff7a6c1a785a1d9eb091e078a5d653bff5f696fa48d80d5ef904f3"
+    },
+    {
+      "type": "sha256",
+      "value": "3a0c4760dec4fed3e822db9a630107da266aaeffea8a0ccf506dfaa5847bd922"
+    },
+    {
+      "type": "sha256",
+      "value": "416c2af571cbefcd13cb2124776bff39386151c76f28527b32206eea1029afc9"
+    },
+    {
+      "type": "sha256",
+      "value": "47bf36bcbb91fe8b103f574bb9b05eecdf2386b962df1a3291a0ccb7f69f66ba"
+    },
+    {
+      "type": "sha256",
+      "value": "480c2f6157b451945d6c993f7aa5e2c9f0587abe103516a9becd2826ac0c8afc"
+    },
+    {
+      "type": "sha256",
+      "value": "527b66e91b4b7d382fadffc6127e07b0c0543ef1c2d18ac0f16dfde9da8934d5"
+    },
+    {
+      "type": "sha256",
+      "value": "7267dd599686495c89dfe5540ca877088d738c6c63e9f3da3efbb9c63e04fcb6"
+    },
+    {
+      "type": "sha256",
+      "value": "7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e"
+    },
+    {
+      "type": "sha256",
+      "value": "8694611d60ecf5f7d611431272ee4be9ec9b69162a0c827f510467c866d522e6"
+    },
+    {
+      "type": "sha256",
+      "value": "9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1"
+    },
+    {
+      "type": "sha256",
+      "value": "ab7c02e86f50246f761e88dec27055fb36d4626b15fcd614f6e7dee6b7e7a315"
+    },
+    {
+      "type": "sha256",
+      "value": "baedaf4715ca090ee2e47dab0768a5a001f1b91e2065eb6b0c30c3694c821b96"
+    },
+    {
+      "type": "sha256",
+      "value": "baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211050d"
+    },
+    {
+      "type": "sha256",
+      "value": "bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d"
+    },
+    {
+      "type": "sha256",
+      "value": "c23ad972c669a38890837a60b5037b8f9e126dc9c3be9c72d28d6fe891fde540"
+    },
+    {
+      "type": "sha256",
+      "value": "c641c25dace745a91c90cbb4361ee5dc82889fbd3e9a7efd5a18bf4f187461f2"
+    },
+    {
+      "type": "sha256",
+      "value": "ca542e0d55dba7e5ad28c352eccb9fee7ff241a16dc98390beaf4819a115c03b"
+    },
+    {
+      "type": "sha256",
+      "value": "cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0"
+    },
+    {
+      "type": "sha256",
+      "value": "d2864011d5c680da511a417ea492caef3b27f4967de62e6257ec3b4e475492e8"
+    },
+    {
+      "type": "sha256",
+      "value": "d8f39eb720af8ef6c3fb80cc9ea491fb0c9c843903aa235f1333e795ef4d44cf"
+    },
+    {
+      "type": "sha256",
+      "value": "da29f53b949ee83a4e779fb9007012fd24c2a1c08d7df05cf61f617b7d181bc2"
+    },
+    {
+      "type": "sha256",
+      "value": "e030b2e188a889298d597e0984ee72e074baf65a6496cf1688b62f8d07ea22b6"
+    },
+    {
+      "type": "sha256",
+      "value": "e44a49d269995db796293b0190989cf6ec6aa8056a0b05802221096a5b996481"
+    },
+    {
+      "type": "sha256",
+      "value": "e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9"
+    },
+    {
+      "type": "sha256",
+      "value": "fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1"
+    },
+    {
+      "type": "url",
+      "value": "https://horizonlauncher.net/install.ps1"
+    },
+    {
+      "type": "url",
+      "value": "https://mail.c1a2.top/dl/7zr.exe"
+    },
+    {
+      "type": "url",
+      "value": "https://mail.c1a2.top/dl/dsv2_py39_agent.7z"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "api.datalayerservice.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "api.technodatabase.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "bookphotohot.pro",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "bookphotoreserv.pro",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "challenge-refernow.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "chat.devminelimited.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "chat.doctecsolutions.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "cj06y9v4xab.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "csa-humanchecknow.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "datalayerservice.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "defs.updater-worelos.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "design.devminelimited.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "docs.datalayerservice.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "drivefeedback.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "filescenter.cloud",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infection"
+    },
+    {
+      "type": "domain",
+      "value": "ftps.upd-domain-goloro.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "helthfulcore.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "joincroud.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "jokesprite.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "justhandsoff.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "kedvs4wiykc.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "kiptownim.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "klassniylink124.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "legaar.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "m-doxa-apodo.duckdns.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "m-doxa-geo.duckdns.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "m-doxa-intel.duckdns.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "m-doxa-vacunas.duckdns.org",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "mailes.upd-domain-goloro.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "mails.updater-worelos.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "ministrew.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "nano.upscale-kolo.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "notstorageapis.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "oeannon.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "partner-conflrmpanel.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "period-checkavaldx.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "photbookguest.pro",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "planner.devminelimited.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "rebronzeal.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "recepyman.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "resources.datalayerservice.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "rotoa-upda-lo.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "safedocphoto.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "sql-updater-service.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "srv.doctecsolutions.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "summonhood.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "upd-domain-goloro.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "update.update-fall.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "update1n5.blob.core.windows.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "update1n6.blob.core.windows.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "update1n7.blob.core.windows.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "update1n9.blob.core.windows.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "updater-worelos.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "updatetmp.blob.core.windows.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "upscale-kolo.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "vesselsystem.xyz",
+      "why": "reported as listed ioc; passed every safety check / suspended by the registrar or registry: it does not resolve; search your DNS logs for it, a lookup suggests an infection"
+    },
+    {
+      "type": "domain",
+      "value": "video.technodatabase.net",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "domain",
+      "value": "visa-safedocs.info",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "104.234.26.163",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "ip",
+      "value": "154.205.154.209",
+      "why": "reported as listed ioc; passed every safety check / held back by validation (REVIEW): network owner unavailable: HTTP 404"
+    },
+    {
+      "type": "ip",
+      "value": "185.186.245.144",
+      "why": "past its 30-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://178.16.54.253/~extranet/Tmsyz.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://178.16.54.253/~extranet/phot7482.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://193.58.122.42/files/hvnc2.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://193.58.122.42/files/rat.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://193.58.122.42/files/rat1.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://193.58.122.42/files/stil.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://193.58.122.42/files/stil1.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "http://94.156.114.250/files/lasttry.exe",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261201T224919Z",
+  "release": "20261203T035817Z"
+}

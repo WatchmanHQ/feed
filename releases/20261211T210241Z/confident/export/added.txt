@@ -1,0 +1,11 @@
+api.nvalt-manager.com
+file.tibetanmonasteries.com
+sergifdhs.com
+www.mailgoogle.app
+130.12.182.25
+154.66.106.155
+162.35.108.23
+182.255.88.100
+b67e9477a0abebe0d9eafdb295c6f085dd8f003f368c138e5529f9e3e728ec6a
+http://132.243.175.158:8008/FinalNimAgent.exe
+http://182.255.88.100/install-1.bat

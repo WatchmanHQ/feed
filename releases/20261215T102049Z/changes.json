@@ -1,0 +1,58 @@
+{
+  "blocking_added": [
+    {
+      "type": "domain",
+      "value": "arcadehearth.com"
+    },
+    {
+      "type": "domain",
+      "value": "marchslurp.com"
+    },
+    {
+      "type": "domain",
+      "value": "roomsranked.com"
+    },
+    {
+      "type": "ip",
+      "value": "147.124.211.248"
+    },
+    {
+      "type": "ip",
+      "value": "159.198.75.197"
+    }
+  ],
+  "blocking_removed": [
+    {
+      "type": "domain",
+      "value": "getmacouscloud.com",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "md5",
+      "value": "cf903e4a1629aa0582fd0363b5786676",
+      "why": "the hash of Fscan, a legitimate tool the attacker used: blocking it would also block legitimate use / analyst override on 2026-12-15: hunt (the hash of fscan, an open-source network scanner the attackers used; worth hunting for, but it is not malware)"
+    },
+    {
+      "type": "sha256",
+      "value": "1bbcb1443bc962e45f5aad53fe3d2c30600e0379715fb6c664cdd3ac126c339e",
+      "why": "analyst override on 2026-12-15: hunt (the digest of a malicious container image, not of a file; worth searching for in container logs, but no endpoint tool can match it)"
+    },
+    {
+      "type": "url",
+      "value": "https://ferncore13.com/2kqYRM0DCrnyJgoS4gVLl_FHJRRdTUhGCbjyuYwpZ6c/m1/update",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://ferncore13.com/curl/608e70d1338612686917ee5cd300ff7ed8e318dfd787a50257f92142e99bd688",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    },
+    {
+      "type": "url",
+      "value": "https://grove-89.com/api/metrics/run?event=pasted",
+      "why": "past its 90-day blocking lifetime, counted from first publication"
+    }
+  ],
+  "previous_release": "20261215T091943Z",
+  "release": "20261215T102049Z"
+}
